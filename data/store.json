@@ -1279,7 +1279,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-01T07:12:27Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -1657,7 +1657,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-01T07:12:27Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -1913,7 +1913,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-01T07:12:27Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -2244,10 +2244,10 @@
         "Mahesh Kappanayil",
         "Gilad Gressel"
       ],
-      "abstract": "Congenital heart disease (CHD) diagnosis and surgical planning often require patient-specific 3D anatomical models, but manual segmentation is labor-intensive, particularly in complex anatomies. Although deep-learning methods can automate this process, they are typically evaluated in-distribution, despite clinically relevant shifts in scanner, protocol, institution, population, and imaging modality. We present, to our knowledge, the first systematic evaluation of out-of-distribution (OOD) generalization in CHD segmentation, using ImageCHD as a held-out target cohort. We compare representative segmentation architectures under combined CT and CMR training, CT-only training, self-supervised pretraining, and limited target-domain adaptation. In-distribution performance proves to be a poor indicator of cross-cohort robustness: nnU-Net achieves the highest validation Dice (0.77) but falls to 0.51 on ImageCHD, while SwinUNETR generalizes substantially better, reaching 0.67 Dice. MAE and JEPA pretraining provide only modest additional benefit, suggesting that architecture contributes more to robustness than the tested pretraining strategies in this setting. When limited target-domain supervision is introduced, all SwinUNETR variants exceed 0.76 Dice with only 11 labeled ImageCHD cases. These findings demonstrate that conventional in-distribution evaluation can obscure clinically important generalization failures and support explicit cross-dataset testing as a key component of CHD segmentation evaluation.",
+      "abstract": "Congenital heart disease (CHD) diagnosis and surgical planning often require patient-specific 3D anatomical models, but manual segmentation is labor-intensive, particularly in complex anatomies. Although deep-learning methods can automate this process, they are typically evaluated in-distribution, despite clinically relevant shifts in scanner, protocol, institution, population, and imaging modality. We present, to our knowledge, the first systematic evaluation of out-of-distribution (OOD) generalization in CHD segmentation, using ImageCHD as a held-out target cohort. We compare representative segmentation architectures under combined CT and CMR training, CT-only training, self-supervised pretraining, and limited target-domain adaptation. In-distribution performance does not predict performance on ImageCHD, since nnU-Net has the highest validation Dice (0.77) but reaches 0.62 on ImageCHD, whereas SwinUNETR reaches 0.66 Dice and has the lowest boundary errors (HD95 19.7 mm, ASSD 4.2 mm). MAE and JEPA pretraining provide only modest additional benefit, suggesting that architecture contributes more to robustness than the tested pretraining strategies in this setting. Adding CMR training data improves the performance of SwinUNETR and CardiacSeg but not that of nnU-Net, which has the highest Dice (0.67) when trained on CT alone. When limited target-domain supervision is introduced, nnU-Net reaches 0.85 Dice and all SwinUNETR variants exceed 0.76 Dice with only 11 labeled ImageCHD cases. These findings demonstrate that conventional in-distribution evaluation can obscure clinically important generalization failures and support explicit cross-dataset testing as a key component of CHD segmentation evaluation.",
       "published": "2026-09-15T12:10:52Z",
-      "updated": "2026-09-21T13:28:23Z",
-      "version": 2,
+      "updated": "2026-12-07T04:09:58Z",
+      "version": 3,
       "identifiers": {
         "arxiv": [
           "2609.17068"
@@ -2257,7 +2257,7 @@
       "url": "https://arxiv.org/abs/2609.17068",
       "pdf": "https://arxiv.org/pdf/2609.17068",
       "venue": "arXiv",
-      "comment": "12 pages, 6 figures, 2 tables. Accepted at STACOM 2026, held in conjunction with MICCAI 2026",
+      "comment": "12 pages, 6 figures, 2 tables. Accepted at STACOM 2026, held in conjunction with MICCAI 2026. v3: nnU-Net ImageCHD results re-run with corrected voxel spacing; all methods re-scored with one evaluation script",
       "categories": [
         "cs.CV",
         "cs.AI"
@@ -2265,7 +2265,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-01T07:12:27Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -2278,7 +2278,7 @@
         "evidence": [
           {
             "label": "DA",
-            "quote": "T-only training, self-supervised pretraining, and limited target-domain adaptation. In-distribution performance proves to be a poor indicator of cross-cohort robustness: nnU-Net achi"
+            "quote": "T-only training, self-supervised pretraining, and limited target-domain adaptation. In-distribution performance does not predict performance on ImageCHD, since nnU-Net has the highes"
           }
         ],
         "note": "自动关键词初筛；标签可能来自背景或对比描述，不代表已核实任务设置、实验条件或论文贡献。"
@@ -2286,90 +2286,80 @@
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
-      "versions": [],
+      "versions": [
+        {
+          "title": "Beyond In-Distribution Metrics: A Systematic Out-of-Distribution Evaluation of Congenital Heart Disease Segmentation",
+          "version": 2,
+          "updated": "2026-09-21T13:28:23Z",
+          "published": "2026-09-15T12:10:52Z"
+        }
+      ],
       "ai_draft": {
-        "summary_zh": "论文系统评估先天性心脏病三维分割的跨队列泛化能力，以ImageCHD作为保留的目标域，比较不同架构、CT/CMR训练、自监督预训练和有限目标域适应。结果表明，域内指标不能可靠预测OOD表现，架构选择比所测试的预训练策略更关键，而少量目标域标注可显著提升适应效果。",
+        "summary_zh": "本文研究先天性心脏病体数据分割的分布外泛化，以ImageCHD为留出目标队列，比较联合CT/CMR训练、仅CT训练、自监督预训练及少量目标域标注适应。作者报告：域内验证排名不能可靠反映目标域表现；联合模态训练的收益依赖模型；所测试预训练的额外收益有限，而少量目标域监督可明显改善分割表现。本文主要贡献是系统评测，而非提出新的分割架构。",
         "problem": {
-          "text": "论文关注先天性心脏病三维分割在扫描仪、协议、机构、人口和成像模态发生变化时的OOD泛化问题。现有研究多采用训练集与测试集同分布的域内评测，难以揭示复杂、异质且长尾心脏解剖下的跨队列性能退化。",
+          "text": "先天性心脏病诊断与手术规划需要患者特异的三维解剖模型，但复杂解剖的人工分割成本高。现有深度学习方法通常只进行同分布评测，难以反映扫描仪、采集协议、机构、人群和成像模态变化下的临床泛化表现。",
           "evidence": [
             {
-              "page": 2,
-              "quote": "Despite strong reported results, existing CHD segmentation methods are evaluated in-distribution, where training and test data share the same dataset, modality, institution, and acquisition setting."
+              "page": 1,
+              "quote": "Congenital heart disease (CHD) diagnosis and surgical plan- ning often require patient-specific 3D anatomical models, but manual segmentation is labor-intensive, particularly in complex anatomies."
             },
             {
-              "page": 2,
-              "quote": "CHD segmentation is especially vul- nerable because CHD anatomy is heterogeneous and long-tailed: rare anatomies, unusual combinations of defects, scanner-specific characteristics, and institution- specific acquisition patterns may be poorly represented or absent in any single training cohort [17, 8]."
+              "page": 1,
+              "quote": "Al- though deep-learning methods can automate this process, they are typ- ically evaluated in-distribution, despite clinically relevant shifts in scan- ner, protocol, institution, population, and imaging modality."
             }
           ]
         },
         "method": {
-          "text": "以3D-Labs私有增强CT和HVSMR-2.0 CMR作为训练来源，以ImageCHD作为保留的OOD目标域，比较nnU-Net、Zhu-Net、CardiacSeg和SwinUNETR。实验覆盖CT+CMR联合训练、CT-only训练和逐步加入目标域标注的适应设置，并在SwinUNETR上比较从头训练与MAE、JEPA自监督预训练；使用Dice、HD95和ASSD评测域内与OOD表现。",
+          "text": "开展系统性跨数据集评测，以ImageCHD作为留出目标域，比较nnU-Net、CardiacSeg、Zhu-Net和SwinUNETR，并考察从头训练及MAE式、JEPA式预训练。实验设置包括联合CT/CMR训练、仅CT训练，以及逐步加入ImageCHD标注的目标域适应；后者属于有目标域监督的适应，不是无监督域适应。",
           "evidence": [
             {
               "page": 2,
               "quote": "Using ImageCHD as a held-out target, we evaluate nnU-Net [7], CardiacSeg [18], the layer-based hybrid encoder–decoder of Zhu et al. [19], hereafter referred to as Zhu-Net for clarity, and SwinUNETR [5], trained from scratch or with MAE-style [6] and JEPA-style [1] pretraining."
             },
             {
-              "page": 3,
-              "quote": "Each model is fine-tuned end-to-end on la- beled data, and performance is evaluated with Dice, HD95, and ASSD on both in-distribution validation data and held-out OOD data."
-            },
-            {
-              "page": 3,
-              "quote": "The training data consist of a private contrast-enhanced CT cohort, 3D-Labs, curated at Amrita Institute of Medical Sciences, Kochi, Kerala, India, and the public HVSMR-2.0 CMR cohort [9]."
+              "page": 2,
+              "quote": "We compare combined CT+CMR training, CT-only training, and target-domain adaptation with progressively added ImageCHD labels."
             }
           ]
         },
         "findings": [
           {
-            "text": "域内性能与跨队列鲁棒性并不一致：nnU-Net获得最高的域内验证Dice，但在ImageCHD上的表现明显下降，说明传统域内评测可能掩盖临床相关的泛化失败。",
+            "text": "域内表现不能预测ImageCHD上的表现：nnU-Net的验证Dice最高，为0.77，但目标域Dice为0.62；SwinUNETR的目标域Dice为0.66，且边界误差最低，HD95为19.7 mm、ASSD为4.2 mm。",
             "evidence": [
               {
                 "page": 1,
-                "quote": "In-distribution per- formance proves to be a poor indicator of cross-cohort robustness: nnU- Net achieves the highest validation Dice (0.77) but falls to 0.51 on Im- ageCHD, while SwinUNETR generalizes substantially better, reaching 0.67 Dice."
+                "quote": "In-distribution per- formance does not predict performance on ImageCHD, since nnU-Net has the highest validation Dice (0.77) but reaches 0.62 on ImageCHD, whereas SwinUNETR reaches 0.66 Dice and has the lowest boundary errors (HD95 19.7 mm, ASSD 4.2 mm)."
+              }
+            ]
+          },
+          {
+            "text": "MAE和JEPA预训练仅带来有限的额外收益。作者据此认为，在本研究设置中，架构对鲁棒性的贡献比所测试的预训练策略更大。",
+            "evidence": [
+              {
+                "page": 1,
+                "quote": "MAE and JEPA pretraining provide only modest additional benefit, suggesting that architecture con- tributes more to robustness than the tested pretraining strategies in this setting."
+              }
+            ]
+          },
+          {
+            "text": "加入CMR训练数据改善了SwinUNETR和CardiacSeg的表现，但未改善nnU-Net；nnU-Net在仅CT训练时取得其最高Dice，为0.67。",
+            "evidence": [
+              {
+                "page": 1,
+                "quote": "Adding CMR training data improves the performance of Swin- UNETR and CardiacSeg but not that of nnU-Net, which has the highest Dice (0.67) when trained on CT alone."
+              }
+            ]
+          },
+          {
+            "text": "引入11例带标注的ImageCHD病例后，nnU-Net达到0.85 Dice，所有SwinUNETR变体均超过0.76 Dice。该适应实验在固定22例留出病例上评测，不能与完全留出目标域的泛化设置混为一谈。",
+            "evidence": [
+              {
+                "page": 1,
+                "quote": "When limited target-domain su- pervision is introduced, nnU-Net reaches 0.85 Dice and all SwinUNETR variants exceed 0.76 Dice with only 11 labeled ImageCHD cases."
               },
               {
-                "page": 6,
-                "quote": "First, the ID and ImageCHD perfor- mance rankings differ substantially: nnU-Net attains the highest overall mean ID Dice of 0.77 but decreases to 0.51 on ImageCHD."
-              }
-            ]
-          },
-          {
-            "text": "在联合CT+CMR训练的比较中，SwinUNETR系列取得最强的ImageCHD表现；从头训练的SwinUNETR达到较高Dice和较低边界误差，MAE与JEPA预训练版本的Dice仅有有限差异。",
-            "evidence": [
-              {
-                "page": 6,
-                "quote": "Second, the SwinUNETR variants achieve the sbtrongest ImageCHD performance among the evaluated methods."
-              },
-              {
-                "page": 6,
-                "quote": "SwinUNETR trained from scratch reaches 0.67 Dice with an HD95 of 42.7 mm and an ASSD of 9.2 mm, while MAE- and JEPA-pretrained SwinUNETR reach 0.68 and 0.67 Dice, respectively."
-              }
-            ]
-          },
-          {
-            "text": "MAE和JEPA预训练只带来 modest 的额外收益，作者据此认为，在该实验设置中，架构对鲁棒性的贡献大于所测试的预训练策略。",
-            "evidence": [
-              {
-                "page": 1,
-                "quote": "MAE and JEPA pretraining provide only modest additional benefit, suggesting that architecture contributes more to robustness than the tested pretraining strategies in this setting."
-              }
-            ]
-          },
-          {
-            "text": "引入有限的目标域监督后，所有SwinUNETR变体都获得了更高的ImageCHD分割表现，表明少量目标域标注能够有效改善适应结果。",
-            "evidence": [
-              {
-                "page": 1,
-                "quote": "When limited target- domain supervision is introduced, all SwinUNETR variants exceed 0.76 Dice with only 11 labeled ImageCHD cases."
-              }
-            ]
-          },
-          {
-            "text": "研究支持将显式跨数据集测试纳入先天性心脏病分割评估，而不能仅依赖常规域内指标判断模型的临床迁移能力。",
-            "evidence": [
-              {
-                "page": 1,
-                "quote": "These findings demonstrate that conventional in-distribution evaluation can obscure clinically impor- tant generalization failures and support explicit cross-dataset testing asarXiv:2609.17068v2 a key component of CHD segmentation evaluation."
+                "page": 5,
+                "quote": "In the adaptation setting, labeled ImageCHD cases are added in increments of 11 and evaluated on a fixed 22- case holdout."
               }
             ]
           }
@@ -2377,105 +2367,150 @@
         "open_problems": [],
         "insights": [
           {
-            "text": "编辑推断：面向临床部署时，应把跨机构、跨设备或跨模态的保留队列评测作为模型选择的重要依据，而不是只看域内验证结果。",
-            "evidence": []
+            "text": "编辑推断：模型选型不宜只看域内验证排名，应将独立目标队列测试与边界指标纳入评估，以识别重叠指标可能掩盖的泛化失败。",
+            "evidence": [
+              {
+                "page": 1,
+                "quote": "In-distribution per- formance does not predict performance on ImageCHD, since nnU-Net has the highest validation Dice (0.77) but reaches 0.62 on ImageCHD, whereas SwinUNETR reaches 0.66 Dice and has the lowest boundary errors (HD95 19.7 mm, ASSD 4.2 mm)."
+              },
+              {
+                "page": 1,
+                "quote": "These findings demonstrate that conventional in-distribution evaluation can ob-arXiv:2609.17068v3 scure clinically important generalization failures and support explicit cross-dataset testing as a key component of CHD segmentation evalu- ation."
+              }
+            ]
           },
           {
-            "text": "编辑推断：在资源有限的目标医院，优先研究少量标注下的目标域适应可能比单纯叠加自监督预训练更具实际价值。",
-            "evidence": []
+            "text": "编辑推断：跨模态数据和自监督预训练不宜被视为必然有效的增强手段，应分别检验其与具体架构的交互收益。",
+            "evidence": [
+              {
+                "page": 1,
+                "quote": "MAE and JEPA pretraining provide only modest additional benefit, suggesting that architecture con- tributes more to robustness than the tested pretraining strategies in this setting."
+              },
+              {
+                "page": 1,
+                "quote": "Adding CMR training data improves the performance of Swin- UNETR and CardiacSeg but not that of nnU-Net, which has the highest Dice (0.67) when trained on CT alone."
+              }
+            ]
           },
           {
-            "text": "编辑推断：架构比较、预训练策略和模态组合应在统一的OOD协议下分别消融，避免把域内优势误判为跨域鲁棒性。",
-            "evidence": []
+            "text": "编辑推断：复现时应分开报告无目标域标注的泛化与有标注目标域适应，并注意适应实验仅采用单次运行，其结果不宜被解读为跨运行稳定性证据。",
+            "evidence": [
+              {
+                "page": 2,
+                "quote": "We compare combined CT+CMR training, CT-only training, and target-domain adaptation with progressively added ImageCHD labels."
+              },
+              {
+                "page": 6,
+                "quote": "The target- domain adaptation experiment uses a single run per label count."
+              }
+            ]
           }
         ],
         "role": {
-          "setting": "源域为3D-Labs增强CT与HVSMR-2.0 CMR，ImageCHD为保留的增强CT目标域，用于OOD泛化与有限目标域适应评测。",
-          "supervision": "分割采用标注数据监督训练；SwinUNETR等还比较从头训练与自监督预训练，并测试加入少量目标域标注的适应。",
-          "modalities": "患者级三维心脏影像，包含增强心脏CT与心血管MR；目标域为增强CT。",
-          "datasets": "3D-Labs私有CT、HVSMR-2.0公共CMR、ImageCHD公共CT。",
-          "evaluation": "在域内验证集和保留OOD测试集上报告Dice、HD95与ASSD；Dice衡量体积重叠，HD95和ASSD衡量边界误差。"
+          "setting": "先天性心脏病三维分割的分布外泛化评测；源域为私有CT及可选CMR，目标域为ImageCHD CT；另设有标注目标域适应。",
+          "supervision": "分割阶段使用标注监督；自监督预训练仅使用对应训练池，无外部数据；适应阶段逐步加入目标域标注，不属于UDA或TTA。",
+          "modalities": "真实患者的心脏体数据，包括对比增强CT和心血管MR；通过跨队列设计模拟临床分布变化，并非仿真影像实验。",
+          "datasets": "源域：私有3D-Labs CT、公开HVSMR-2.0 CMR；留出目标域：公开ImageCHD对比增强CT。",
+          "evaluation": "报告Dice、HD95和ASSD；按结构计算后平均，使用原生体素网格与间距；比较域内验证和留出目标域，适应实验采用固定留出集。"
         },
         "evidence": [
           {
-            "claim": "论文关注先天性心脏病三维分割在扫描仪、协议、机构、人口和成像模态发生变化时的OOD泛化问题。现有研究多采用训练集与测试集同分布的域内评测，难以揭示复杂、异质且长尾心脏解剖下的跨队列性能退化。",
-            "page": 2,
-            "quote": "Despite strong reported results, existing CHD segmentation methods are evaluated in-distribution, where training and test data share the same dataset, modality, institution, and acquisition setting.",
-            "source": "https://arxiv.org/pdf/2609.17068v2#page=2"
+            "claim": "先天性心脏病诊断与手术规划需要患者特异的三维解剖模型，但复杂解剖的人工分割成本高。现有深度学习方法通常只进行同分布评测，难以反映扫描仪、采集协议、机构、人群和成像模态变化下的临床泛化表现。",
+            "page": 1,
+            "quote": "Congenital heart disease (CHD) diagnosis and surgical plan- ning often require patient-specific 3D anatomical models, but manual segmentation is labor-intensive, particularly in complex anatomies.",
+            "source": "https://arxiv.org/pdf/2609.17068v3#page=1"
           },
           {
-            "claim": "论文关注先天性心脏病三维分割在扫描仪、协议、机构、人口和成像模态发生变化时的OOD泛化问题。现有研究多采用训练集与测试集同分布的域内评测，难以揭示复杂、异质且长尾心脏解剖下的跨队列性能退化。",
-            "page": 2,
-            "quote": "CHD segmentation is especially vul- nerable because CHD anatomy is heterogeneous and long-tailed: rare anatomies, unusual combinations of defects, scanner-specific characteristics, and institution- specific acquisition patterns may be poorly represented or absent in any single training cohort [17, 8].",
-            "source": "https://arxiv.org/pdf/2609.17068v2#page=2"
+            "claim": "先天性心脏病诊断与手术规划需要患者特异的三维解剖模型，但复杂解剖的人工分割成本高。现有深度学习方法通常只进行同分布评测，难以反映扫描仪、采集协议、机构、人群和成像模态变化下的临床泛化表现。",
+            "page": 1,
+            "quote": "Al- though deep-learning methods can automate this process, they are typ- ically evaluated in-distribution, despite clinically relevant shifts in scan- ner, protocol, institution, population, and imaging modality.",
+            "source": "https://arxiv.org/pdf/2609.17068v3#page=1"
           },
           {
-            "claim": "以3D-Labs私有增强CT和HVSMR-2.0 CMR作为训练来源，以ImageCHD作为保留的OOD目标域，比较nnU-Net、Zhu-Net、CardiacSeg和SwinUNETR。实验覆盖CT+CMR联合训练、CT-only训练和逐步加入目标域标注的适应设置，并在SwinUNETR上比较从头训练与MAE、JEPA自监督预训练；使用Dice、HD95和ASSD评测域内与OOD表现。",
+            "claim": "开展系统性跨数据集评测，以ImageCHD作为留出目标域，比较nnU-Net、CardiacSeg、Zhu-Net和SwinUNETR，并考察从头训练及MAE式、JEPA式预训练。实验设置包括联合CT/CMR训练、仅CT训练，以及逐步加入ImageCHD标注的目标域适应；后者属于有目标域监督的适应，不是无监督域适应。",
             "page": 2,
             "quote": "Using ImageCHD as a held-out target, we evaluate nnU-Net [7], CardiacSeg [18], the layer-based hybrid encoder–decoder of Zhu et al. [19], hereafter referred to as Zhu-Net for clarity, and SwinUNETR [5], trained from scratch or with MAE-style [6] and JEPA-style [1] pretraining.",
-            "source": "https://arxiv.org/pdf/2609.17068v2#page=2"
+            "source": "https://arxiv.org/pdf/2609.17068v3#page=2"
           },
           {
-            "claim": "以3D-Labs私有增强CT和HVSMR-2.0 CMR作为训练来源，以ImageCHD作为保留的OOD目标域，比较nnU-Net、Zhu-Net、CardiacSeg和SwinUNETR。实验覆盖CT+CMR联合训练、CT-only训练和逐步加入目标域标注的适应设置，并在SwinUNETR上比较从头训练与MAE、JEPA自监督预训练；使用Dice、HD95和ASSD评测域内与OOD表现。",
-            "page": 3,
-            "quote": "Each model is fine-tuned end-to-end on la- beled data, and performance is evaluated with Dice, HD95, and ASSD on both in-distribution validation data and held-out OOD data.",
-            "source": "https://arxiv.org/pdf/2609.17068v2#page=3"
+            "claim": "开展系统性跨数据集评测，以ImageCHD作为留出目标域，比较nnU-Net、CardiacSeg、Zhu-Net和SwinUNETR，并考察从头训练及MAE式、JEPA式预训练。实验设置包括联合CT/CMR训练、仅CT训练，以及逐步加入ImageCHD标注的目标域适应；后者属于有目标域监督的适应，不是无监督域适应。",
+            "page": 2,
+            "quote": "We compare combined CT+CMR training, CT-only training, and target-domain adaptation with progressively added ImageCHD labels.",
+            "source": "https://arxiv.org/pdf/2609.17068v3#page=2"
           },
           {
-            "claim": "以3D-Labs私有增强CT和HVSMR-2.0 CMR作为训练来源，以ImageCHD作为保留的OOD目标域，比较nnU-Net、Zhu-Net、CardiacSeg和SwinUNETR。实验覆盖CT+CMR联合训练、CT-only训练和逐步加入目标域标注的适应设置，并在SwinUNETR上比较从头训练与MAE、JEPA自监督预训练；使用Dice、HD95和ASSD评测域内与OOD表现。",
-            "page": 3,
-            "quote": "The training data consist of a private contrast-enhanced CT cohort, 3D-Labs, curated at Amrita Institute of Medical Sciences, Kochi, Kerala, India, and the public HVSMR-2.0 CMR cohort [9].",
-            "source": "https://arxiv.org/pdf/2609.17068v2#page=3"
-          },
-          {
-            "claim": "域内性能与跨队列鲁棒性并不一致：nnU-Net获得最高的域内验证Dice，但在ImageCHD上的表现明显下降，说明传统域内评测可能掩盖临床相关的泛化失败。",
+            "claim": "域内表现不能预测ImageCHD上的表现：nnU-Net的验证Dice最高，为0.77，但目标域Dice为0.62；SwinUNETR的目标域Dice为0.66，且边界误差最低，HD95为19.7 mm、ASSD为4.2 mm。",
             "page": 1,
-            "quote": "In-distribution per- formance proves to be a poor indicator of cross-cohort robustness: nnU- Net achieves the highest validation Dice (0.77) but falls to 0.51 on Im- ageCHD, while SwinUNETR generalizes substantially better, reaching 0.67 Dice.",
-            "source": "https://arxiv.org/pdf/2609.17068v2#page=1"
+            "quote": "In-distribution per- formance does not predict performance on ImageCHD, since nnU-Net has the highest validation Dice (0.77) but reaches 0.62 on ImageCHD, whereas SwinUNETR reaches 0.66 Dice and has the lowest boundary errors (HD95 19.7 mm, ASSD 4.2 mm).",
+            "source": "https://arxiv.org/pdf/2609.17068v3#page=1"
           },
           {
-            "claim": "域内性能与跨队列鲁棒性并不一致：nnU-Net获得最高的域内验证Dice，但在ImageCHD上的表现明显下降，说明传统域内评测可能掩盖临床相关的泛化失败。",
+            "claim": "MAE和JEPA预训练仅带来有限的额外收益。作者据此认为，在本研究设置中，架构对鲁棒性的贡献比所测试的预训练策略更大。",
+            "page": 1,
+            "quote": "MAE and JEPA pretraining provide only modest additional benefit, suggesting that architecture con- tributes more to robustness than the tested pretraining strategies in this setting.",
+            "source": "https://arxiv.org/pdf/2609.17068v3#page=1"
+          },
+          {
+            "claim": "加入CMR训练数据改善了SwinUNETR和CardiacSeg的表现，但未改善nnU-Net；nnU-Net在仅CT训练时取得其最高Dice，为0.67。",
+            "page": 1,
+            "quote": "Adding CMR training data improves the performance of Swin- UNETR and CardiacSeg but not that of nnU-Net, which has the highest Dice (0.67) when trained on CT alone.",
+            "source": "https://arxiv.org/pdf/2609.17068v3#page=1"
+          },
+          {
+            "claim": "引入11例带标注的ImageCHD病例后，nnU-Net达到0.85 Dice，所有SwinUNETR变体均超过0.76 Dice。该适应实验在固定22例留出病例上评测，不能与完全留出目标域的泛化设置混为一谈。",
+            "page": 1,
+            "quote": "When limited target-domain su- pervision is introduced, nnU-Net reaches 0.85 Dice and all SwinUNETR variants exceed 0.76 Dice with only 11 labeled ImageCHD cases.",
+            "source": "https://arxiv.org/pdf/2609.17068v3#page=1"
+          },
+          {
+            "claim": "引入11例带标注的ImageCHD病例后，nnU-Net达到0.85 Dice，所有SwinUNETR变体均超过0.76 Dice。该适应实验在固定22例留出病例上评测，不能与完全留出目标域的泛化设置混为一谈。",
+            "page": 5,
+            "quote": "In the adaptation setting, labeled ImageCHD cases are added in increments of 11 and evaluated on a fixed 22- case holdout.",
+            "source": "https://arxiv.org/pdf/2609.17068v3#page=5"
+          },
+          {
+            "claim": "编辑推断：模型选型不宜只看域内验证排名，应将独立目标队列测试与边界指标纳入评估，以识别重叠指标可能掩盖的泛化失败。",
+            "page": 1,
+            "quote": "In-distribution per- formance does not predict performance on ImageCHD, since nnU-Net has the highest validation Dice (0.77) but reaches 0.62 on ImageCHD, whereas SwinUNETR reaches 0.66 Dice and has the lowest boundary errors (HD95 19.7 mm, ASSD 4.2 mm).",
+            "source": "https://arxiv.org/pdf/2609.17068v3#page=1"
+          },
+          {
+            "claim": "编辑推断：模型选型不宜只看域内验证排名，应将独立目标队列测试与边界指标纳入评估，以识别重叠指标可能掩盖的泛化失败。",
+            "page": 1,
+            "quote": "These findings demonstrate that conventional in-distribution evaluation can ob-arXiv:2609.17068v3 scure clinically important generalization failures and support explicit cross-dataset testing as a key component of CHD segmentation evalu- ation.",
+            "source": "https://arxiv.org/pdf/2609.17068v3#page=1"
+          },
+          {
+            "claim": "编辑推断：跨模态数据和自监督预训练不宜被视为必然有效的增强手段，应分别检验其与具体架构的交互收益。",
+            "page": 1,
+            "quote": "MAE and JEPA pretraining provide only modest additional benefit, suggesting that architecture con- tributes more to robustness than the tested pretraining strategies in this setting.",
+            "source": "https://arxiv.org/pdf/2609.17068v3#page=1"
+          },
+          {
+            "claim": "编辑推断：跨模态数据和自监督预训练不宜被视为必然有效的增强手段，应分别检验其与具体架构的交互收益。",
+            "page": 1,
+            "quote": "Adding CMR training data improves the performance of Swin- UNETR and CardiacSeg but not that of nnU-Net, which has the highest Dice (0.67) when trained on CT alone.",
+            "source": "https://arxiv.org/pdf/2609.17068v3#page=1"
+          },
+          {
+            "claim": "编辑推断：复现时应分开报告无目标域标注的泛化与有标注目标域适应，并注意适应实验仅采用单次运行，其结果不宜被解读为跨运行稳定性证据。",
+            "page": 2,
+            "quote": "We compare combined CT+CMR training, CT-only training, and target-domain adaptation with progressively added ImageCHD labels.",
+            "source": "https://arxiv.org/pdf/2609.17068v3#page=2"
+          },
+          {
+            "claim": "编辑推断：复现时应分开报告无目标域标注的泛化与有标注目标域适应，并注意适应实验仅采用单次运行，其结果不宜被解读为跨运行稳定性证据。",
             "page": 6,
-            "quote": "First, the ID and ImageCHD perfor- mance rankings differ substantially: nnU-Net attains the highest overall mean ID Dice of 0.77 but decreases to 0.51 on ImageCHD.",
-            "source": "https://arxiv.org/pdf/2609.17068v2#page=6"
-          },
-          {
-            "claim": "在联合CT+CMR训练的比较中，SwinUNETR系列取得最强的ImageCHD表现；从头训练的SwinUNETR达到较高Dice和较低边界误差，MAE与JEPA预训练版本的Dice仅有有限差异。",
-            "page": 6,
-            "quote": "Second, the SwinUNETR variants achieve the sbtrongest ImageCHD performance among the evaluated methods.",
-            "source": "https://arxiv.org/pdf/2609.17068v2#page=6"
-          },
-          {
-            "claim": "在联合CT+CMR训练的比较中，SwinUNETR系列取得最强的ImageCHD表现；从头训练的SwinUNETR达到较高Dice和较低边界误差，MAE与JEPA预训练版本的Dice仅有有限差异。",
-            "page": 6,
-            "quote": "SwinUNETR trained from scratch reaches 0.67 Dice with an HD95 of 42.7 mm and an ASSD of 9.2 mm, while MAE- and JEPA-pretrained SwinUNETR reach 0.68 and 0.67 Dice, respectively.",
-            "source": "https://arxiv.org/pdf/2609.17068v2#page=6"
-          },
-          {
-            "claim": "MAE和JEPA预训练只带来 modest 的额外收益，作者据此认为，在该实验设置中，架构对鲁棒性的贡献大于所测试的预训练策略。",
-            "page": 1,
-            "quote": "MAE and JEPA pretraining provide only modest additional benefit, suggesting that architecture contributes more to robustness than the tested pretraining strategies in this setting.",
-            "source": "https://arxiv.org/pdf/2609.17068v2#page=1"
-          },
-          {
-            "claim": "引入有限的目标域监督后，所有SwinUNETR变体都获得了更高的ImageCHD分割表现，表明少量目标域标注能够有效改善适应结果。",
-            "page": 1,
-            "quote": "When limited target- domain supervision is introduced, all SwinUNETR variants exceed 0.76 Dice with only 11 labeled ImageCHD cases.",
-            "source": "https://arxiv.org/pdf/2609.17068v2#page=1"
-          },
-          {
-            "claim": "研究支持将显式跨数据集测试纳入先天性心脏病分割评估，而不能仅依赖常规域内指标判断模型的临床迁移能力。",
-            "page": 1,
-            "quote": "These findings demonstrate that conventional in-distribution evaluation can obscure clinically impor- tant generalization failures and support explicit cross-dataset testing asarXiv:2609.17068v2 a key component of CHD segmentation evaluation.",
-            "source": "https://arxiv.org/pdf/2609.17068v2#page=1"
+            "quote": "The target- domain adaptation experiment uses a single run per label count.",
+            "source": "https://arxiv.org/pdf/2609.17068v3#page=6"
           }
         ],
         "model": "gpt-6.1-sol",
         "prompt_version": "3d-seg-reading-v4",
-        "generated_at": "2026-10-17T09:53:47Z",
+        "generated_at": "2026-12-08T05:22:16Z",
         "human_approved": false,
         "stale": false,
-        "source_hash": "8b653be2516afe0f2eb9727164bdfb296282b754b0a677380195bc7a36832512",
+        "source_hash": "0db209ef44256246160ae70f60427cf673a9d438fcb0598f5d2de9145d29a031",
         "scope": "pdf-evidence",
         "input_pages": [
           1,
@@ -2520,7 +2555,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-01T07:12:27Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -3684,7 +3719,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-01T07:12:27Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -6558,7 +6593,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-01T07:12:27Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -6904,7 +6939,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-01T07:12:27Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -7532,7 +7567,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-01T07:12:27Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -7777,7 +7812,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-01T07:12:27Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -8049,7 +8084,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-01T07:12:27Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -8310,7 +8345,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-01T07:12:27Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -8649,7 +8684,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-01T07:12:27Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -31830,6 +31865,7 @@
           "2511.06782"
         ],
         "doi": [
+          "10.1109/jbhi.2026.3708734",
           "10.48550/arXiv.2511.06782"
         ]
       },
@@ -31844,7 +31880,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -32100,7 +32136,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -32404,7 +32440,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -32972,7 +33008,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -34490,7 +34526,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -36036,7 +36072,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -37130,7 +37166,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -38105,7 +38141,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -38422,7 +38458,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -40104,7 +40140,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -40418,7 +40454,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -42509,7 +42545,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -42767,7 +42803,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -43305,7 +43341,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -43557,7 +43593,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-01T07:12:27Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -43824,7 +43860,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -44145,7 +44181,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -44416,7 +44452,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -44727,7 +44763,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -45027,7 +45063,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -45323,7 +45359,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -45583,7 +45619,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -45900,7 +45936,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -46194,7 +46230,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -48347,7 +48383,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-17T03:33:33Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -48897,7 +48933,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-17T03:33:33Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -53978,7 +54014,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-17T17:54:45Z",
-      "last_seen": "2026-11-29T22:49:54Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -74193,7 +74229,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-01T07:12:27Z",
-      "last_seen": "2026-12-06T22:53:26Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -74855,7 +74891,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-03T18:25:33Z",
-      "last_seen": "2026-12-06T22:53:26Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -75096,7 +75132,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-03T18:25:33Z",
-      "last_seen": "2026-12-06T22:53:26Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -75361,7 +75397,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-03T18:25:33Z",
-      "last_seen": "2026-12-06T22:53:26Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -75658,7 +75694,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-03T18:25:33Z",
-      "last_seen": "2026-12-06T22:53:26Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -75963,7 +75999,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-04T23:27:50Z",
-      "last_seen": "2026-12-06T22:53:26Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -76260,7 +76296,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-04T23:27:50Z",
-      "last_seen": "2026-12-06T22:53:26Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -76577,7 +76613,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-04T23:27:50Z",
-      "last_seen": "2026-12-06T22:53:26Z",
+      "last_seen": "2026-12-08T05:20:45Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -76820,28 +76856,396 @@
           17
         ]
       }
+    },
+    "arxiv:2612.07385": {
+      "id": "arxiv:2612.07385",
+      "title": "Scaling Enables Generalist Brain MRI Foundation Models",
+      "authors": [
+        "Asbjørn Munk",
+        "Stefano Cerri",
+        "Jakob Ambsdorf",
+        "Daniel Penchev",
+        "Pablo Rocamora García",
+        "Sebastian Nørgaard Llambias",
+        "Michael Eriksen Benros",
+        "Juan Eugenio Iglesias",
+        "Mads Nielsen"
+      ],
+      "abstract": "Foundation models have emerged as generalists in vision and language, yet brain MRI foundation models typically excel at either classification or segmentation, but not both. Here we show that scale overcomes this trade-off. We introduce BIG-FOMO, a family of 3D vision transformers with up to 1B parameters, pretrained on 2.8M scans from 981 public sources at native resolution. Across 30 tasks, BIG-FOMO outperforms 15 existing methods in overall rank and achieves state-of-the-art performance on both classification and segmentation. Controlled experiments show that transformers benefit substantially more from increased model size and pretraining duration than convolutional encoders, particularly for segmentation. Even with a frozen encoder, BIG-FOMO achieves state-of-the-art classification and retains 94-98% of fine-tuned segmentation performance at a fraction of the compute. Its advantage over existing methods is largest when limited supervision and domain shift coincide, conditions typical of clinical deployment. All pretrained models are publicly available on Hugging Face.",
+      "published": "2026-12-04T12:28:41Z",
+      "updated": "2026-12-04T12:28:41Z",
+      "version": 1,
+      "identifiers": {
+        "arxiv": [
+          "2612.07385"
+        ],
+        "doi": []
+      },
+      "url": "https://arxiv.org/abs/2612.07385",
+      "pdf": "https://arxiv.org/pdf/2612.07385",
+      "venue": "arXiv",
+      "comment": "32 pages, 4 main figures and 7 Extended Data figures",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "imported": false,
+      "origin": "arxiv",
+      "first_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-08T05:20:45Z",
+      "classification": {
+        "bucket": "related",
+        "tracks": [],
+        "task": "segmentation-unspecified",
+        "methods": [
+          "foundation-model"
+        ],
+        "basis": "title+abstract",
+        "certainty": "needs-review",
+        "evidence": [],
+        "note": "自动关键词初筛；标签可能来自背景或对比描述，不代表已核实任务设置、实验条件或论文贡献。"
+      },
+      "review_status": "candidate",
+      "full_text_read": false,
+      "warnings": [],
+      "versions": [],
+      "ai_draft": {
+        "summary_zh": "本文研究脑MRI基础模型难以同时兼顾分类与分割的问题。作者提出BIG-FOMO，以大规模脑MRI数据预训练三维视觉Transformer，并报告其在分类与分割评测中均达到最先进表现。受控实验显示，扩大模型和延长预训练对Transformer尤其有利，而固定采样预算下增加独立预训练数据并未带来一致收益。冻结编码器仍可保留大部分分割性能；优势在少标注与域偏移并存时尤为突出。",
+        "problem": {
+          "text": "现有脑MRI基础模型通常擅长体积级分类或体素级分割中的一类，难以兼顾全局与局部任务。论文研究能否用单一预训练编码器同时支持两类任务，并在标注稀缺、采集条件变化的场景中高效适配。",
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Yet, existing brain MRI foundation models remain specialists, excelling at either global, volume-level tasks such as classification, or local, voxel-level tasks such as segmentation, but rarely on both."
+            },
+            {
+              "page": 1,
+              "quote": "Such generalists are particularly relevant to medicine, where annotated data are scarce and the prospect of a single pretrained encoder that can be efficiently adapted to new tasks and acquisition settings is appealing [6, 7]."
+            }
+          ]
+        },
+        "method": {
+          "text": "提出BIG-FOMO三维视觉Transformer模型家族，在原生分辨率脑MRI上开展大规模预训练。预训练采用掩码自编码与增强逆转，数据来自FOMO3M，包含经过最少预处理的异质脑MRI扫描。方法的核心是扩大模型规模并利用大规模重建式预训练学习通用表示。",
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "We introduce BIG-FOMO, a family of 3D vision transformers with up to 1B parameters, pretrained on 2.8M scans from 981 public sources at native resolution."
+            },
+            {
+              "page": 2,
+              "quote": "The models are pretrained with masked autoencoding [21] and augmentation reversal [22] on FOMO3M, to our knowledge the largest public brain MRI corpus to date, comprising 2.8 million minimally preprocessed scans from 981 sources in 44 countries (Fig. 1a; Extended Data Fig. 2)."
+            }
+          ]
+        },
+        "findings": [
+          {
+            "text": "在30项任务中，BIG-FOMO-H的平均任务排名为3.57，优于15种既有方法中最佳方法的10.33，并在分类与分割两类任务中均排名第一。",
+            "evidence": [
+              {
+                "page": 2,
+                "quote": "Across all 30 tasks, BIG-FOMO-H achieves a mean task rank of 3.57, compared with 10.33 for the best of 15 existing methods, and ranks first in both classification and segmentation."
+              }
+            ]
+          },
+          {
+            "text": "在完整训练数据、无域偏移的分割设置下，BIG-FOMO-H的平均Dice为0.730，超过nnU-Net的0.721；少样本域外分割中，作者报告二者分别为0.660与0.494。",
+            "evidence": [
+              {
+                "page": 3,
+                "quote": "While the smallest variant, BIG-FOMO-B, remained slightly below it (0.718 vs. 0.721 for nnU-Net), scaling to BIG-FOMO-H achieves a mean Dice of 0.730 (Fig. 4)."
+              },
+              {
+                "page": 3,
+                "quote": "Out of distribution and with few training cases, the gap to nn-UNet widened, reaching 0.660 versus 0.494 in few-shot OOD segmentation."
+              }
+            ]
+          },
+          {
+            "text": "Transformer随模型规模和预训练时长增加持续改善，分割收益尤其明显；同数据训练的卷积编码器收益较小。但在固定采样预算下，增加独立预训练数据量未产生一致收益。",
+            "evidence": [
+              {
+                "page": 2,
+                "quote": "Transformers improve consistently with model size and pretraining duration, most strongly for segmentation, whereas convolutional encoders trained on the same data gain comparatively little."
+              },
+              {
+                "page": 2,
+                "quote": "By contrast, increasing the amount of unique pretraining data yields no consistent gains at fixed sample budgets."
+              }
+            ]
+          },
+          {
+            "text": "所有分类实验均使用冻结编码器与轻量探测器。分割中，冻结编码器保留了完整微调Dice的94–98%，训练计算量最高降低2.48×。",
+            "evidence": [
+              {
+                "page": 5,
+                "quote": "All classification experiments already relied on frozen encoders with lightweight probes."
+              },
+              {
+                "page": 5,
+                "quote": "Freezing the encoder retained 94–98% of the fine-tuned Dice, while reducing training compute by up to 2.48×."
+              }
+            ]
+          },
+          {
+            "text": "性能优势延伸至此前未见站点的数据；当标注有限与域偏移同时出现时，分割收益最大，且仅需较少适配。",
+            "evidence": [
+              {
+                "page": 2,
+                "quote": "Its performance advantage extends to data from previously unseen sites and is particularly pronounced when only a few annotated training cases are available."
+              },
+              {
+                "page": 2,
+                "quote": "These benefits compound in settings that reflect clinical constraints: BIG-FOMO achieves its largest segmentation gains when limited supervision and domain shift coincide, while requiring only minimal adaptation."
+              }
+            ]
+          }
+        ],
+        "open_problems": [
+          {
+            "text": "分类任务的扩展收益比分割更早达到饱和，增加规模并非对所有任务都持续有效。",
+            "evidence": [
+              {
+                "page": 7,
+                "quote": "However, gains for classification saturated earlier than for segmenta- tion."
+              }
+            ],
+            "kind": "limitation"
+          },
+          {
+            "text": "部分单独任务从完整微调中获益更多，因此仅适配解码器并不能在所有任务上替代完整微调。",
+            "evidence": [
+              {
+                "page": 5,
+                "quote": "Although some individual tasks benefited more from full fine-tuning, adapting only the decoder is often sufficient."
+              }
+            ],
+            "kind": "limitation"
+          },
+          {
+            "text": "分割性能在作者测试的最长预训练时长下仍在改善，进一步扩展预训练是否继续带来收益值得验证。",
+            "evidence": [
+              {
+                "page": 2,
+                "quote": "For segmentation, performance is still improving at the longest pretraining duration we tested, suggesting that further scaling could yield additional gains."
+              }
+            ],
+            "kind": "future-work"
+          }
+        ],
+        "insights": [
+          {
+            "text": "编辑推断：规划预训练预算时，应分别考察模型规模、训练时长与独立数据量，不能把扩大数据覆盖直接等同于性能提升。",
+            "evidence": [
+              {
+                "page": 2,
+                "quote": "Transformers improve consistently with model size and pretraining duration, most strongly for segmentation, whereas convolutional encoders trained on the same data gain comparatively little."
+              },
+              {
+                "page": 2,
+                "quote": "By contrast, increasing the amount of unique pretraining data yields no consistent gains at fixed sample budgets."
+              }
+            ]
+          },
+          {
+            "text": "编辑推断：适配资源有限时，可优先评估冻结编码器方案，再根据任务表现决定是否完整微调，避免默认更新全部参数。",
+            "evidence": [
+              {
+                "page": 5,
+                "quote": "Freezing the encoder retained 94–98% of the fine-tuned Dice, while reducing training compute by up to 2.48×."
+              },
+              {
+                "page": 5,
+                "quote": "Although some individual tasks benefited more from full fine-tuning, adapting only the decoder is often sufficient."
+              }
+            ]
+          },
+          {
+            "text": "编辑推断：通用医学影像编码器的评测宜同时覆盖分类与分割，并区分完整数据、少样本及域外设置，避免单一协议掩盖能力差异。",
+            "evidence": [
+              {
+                "page": 2,
+                "quote": "The evaluation comprises 13 classification and 17 segmentation tasks over six evaluation settings: both classification and segmentation were evaluated in-distribution (ID) and out-of-distribution (OOD), and segmentation was addi- tionally evaluated with the full training data and within a few-shot regime."
+              }
+            ]
+          }
+        ],
+        "role": {
+          "setting": "脑MRI分类与分割基础模型预训练及下游适配，含域内、域外和未见站点评测；具体源域与目标域划分未说明，不能据此归为UDA或TTA。",
+          "supervision": "掩码自编码预训练；分类使用冻结编码器与轻量探测器，分割比较完整微调与冻结编码器适配，覆盖完整标注数据及少样本条件。",
+          "modalities": "三维脑MRI体数据，包含异质采集及多序列任务；使用原生分辨率与最少预处理，未说明使用文本模态。",
+          "datasets": "预训练数据为FOMO3M；部分研究数据来自ADNI、AIBL、HABS-HD等公共研究。下游任务对应数据集清单未说明。",
+          "evaluation": "采用平均任务排名和分割Dice；覆盖分类、分割的域内与域外评测，以及分割的完整数据和少样本设置，并比较适配训练计算量。"
+        },
+        "evidence": [
+          {
+            "claim": "现有脑MRI基础模型通常擅长体积级分类或体素级分割中的一类，难以兼顾全局与局部任务。论文研究能否用单一预训练编码器同时支持两类任务，并在标注稀缺、采集条件变化的场景中高效适配。",
+            "page": 2,
+            "quote": "Yet, existing brain MRI foundation models remain specialists, excelling at either global, volume-level tasks such as classification, or local, voxel-level tasks such as segmentation, but rarely on both.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=2"
+          },
+          {
+            "claim": "现有脑MRI基础模型通常擅长体积级分类或体素级分割中的一类，难以兼顾全局与局部任务。论文研究能否用单一预训练编码器同时支持两类任务，并在标注稀缺、采集条件变化的场景中高效适配。",
+            "page": 1,
+            "quote": "Such generalists are particularly relevant to medicine, where annotated data are scarce and the prospect of a single pretrained encoder that can be efficiently adapted to new tasks and acquisition settings is appealing [6, 7].",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=1"
+          },
+          {
+            "claim": "提出BIG-FOMO三维视觉Transformer模型家族，在原生分辨率脑MRI上开展大规模预训练。预训练采用掩码自编码与增强逆转，数据来自FOMO3M，包含经过最少预处理的异质脑MRI扫描。方法的核心是扩大模型规模并利用大规模重建式预训练学习通用表示。",
+            "page": 1,
+            "quote": "We introduce BIG-FOMO, a family of 3D vision transformers with up to 1B parameters, pretrained on 2.8M scans from 981 public sources at native resolution.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=1"
+          },
+          {
+            "claim": "提出BIG-FOMO三维视觉Transformer模型家族，在原生分辨率脑MRI上开展大规模预训练。预训练采用掩码自编码与增强逆转，数据来自FOMO3M，包含经过最少预处理的异质脑MRI扫描。方法的核心是扩大模型规模并利用大规模重建式预训练学习通用表示。",
+            "page": 2,
+            "quote": "The models are pretrained with masked autoencoding [21] and augmentation reversal [22] on FOMO3M, to our knowledge the largest public brain MRI corpus to date, comprising 2.8 million minimally preprocessed scans from 981 sources in 44 countries (Fig. 1a; Extended Data Fig. 2).",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=2"
+          },
+          {
+            "claim": "在30项任务中，BIG-FOMO-H的平均任务排名为3.57，优于15种既有方法中最佳方法的10.33，并在分类与分割两类任务中均排名第一。",
+            "page": 2,
+            "quote": "Across all 30 tasks, BIG-FOMO-H achieves a mean task rank of 3.57, compared with 10.33 for the best of 15 existing methods, and ranks first in both classification and segmentation.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=2"
+          },
+          {
+            "claim": "在完整训练数据、无域偏移的分割设置下，BIG-FOMO-H的平均Dice为0.730，超过nnU-Net的0.721；少样本域外分割中，作者报告二者分别为0.660与0.494。",
+            "page": 3,
+            "quote": "While the smallest variant, BIG-FOMO-B, remained slightly below it (0.718 vs. 0.721 for nnU-Net), scaling to BIG-FOMO-H achieves a mean Dice of 0.730 (Fig. 4).",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=3"
+          },
+          {
+            "claim": "在完整训练数据、无域偏移的分割设置下，BIG-FOMO-H的平均Dice为0.730，超过nnU-Net的0.721；少样本域外分割中，作者报告二者分别为0.660与0.494。",
+            "page": 3,
+            "quote": "Out of distribution and with few training cases, the gap to nn-UNet widened, reaching 0.660 versus 0.494 in few-shot OOD segmentation.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=3"
+          },
+          {
+            "claim": "Transformer随模型规模和预训练时长增加持续改善，分割收益尤其明显；同数据训练的卷积编码器收益较小。但在固定采样预算下，增加独立预训练数据量未产生一致收益。",
+            "page": 2,
+            "quote": "Transformers improve consistently with model size and pretraining duration, most strongly for segmentation, whereas convolutional encoders trained on the same data gain comparatively little.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=2"
+          },
+          {
+            "claim": "Transformer随模型规模和预训练时长增加持续改善，分割收益尤其明显；同数据训练的卷积编码器收益较小。但在固定采样预算下，增加独立预训练数据量未产生一致收益。",
+            "page": 2,
+            "quote": "By contrast, increasing the amount of unique pretraining data yields no consistent gains at fixed sample budgets.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=2"
+          },
+          {
+            "claim": "所有分类实验均使用冻结编码器与轻量探测器。分割中，冻结编码器保留了完整微调Dice的94–98%，训练计算量最高降低2.48×。",
+            "page": 5,
+            "quote": "All classification experiments already relied on frozen encoders with lightweight probes.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=5"
+          },
+          {
+            "claim": "所有分类实验均使用冻结编码器与轻量探测器。分割中，冻结编码器保留了完整微调Dice的94–98%，训练计算量最高降低2.48×。",
+            "page": 5,
+            "quote": "Freezing the encoder retained 94–98% of the fine-tuned Dice, while reducing training compute by up to 2.48×.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=5"
+          },
+          {
+            "claim": "性能优势延伸至此前未见站点的数据；当标注有限与域偏移同时出现时，分割收益最大，且仅需较少适配。",
+            "page": 2,
+            "quote": "Its performance advantage extends to data from previously unseen sites and is particularly pronounced when only a few annotated training cases are available.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=2"
+          },
+          {
+            "claim": "性能优势延伸至此前未见站点的数据；当标注有限与域偏移同时出现时，分割收益最大，且仅需较少适配。",
+            "page": 2,
+            "quote": "These benefits compound in settings that reflect clinical constraints: BIG-FOMO achieves its largest segmentation gains when limited supervision and domain shift coincide, while requiring only minimal adaptation.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=2"
+          },
+          {
+            "claim": "分类任务的扩展收益比分割更早达到饱和，增加规模并非对所有任务都持续有效。",
+            "page": 7,
+            "quote": "However, gains for classification saturated earlier than for segmenta- tion.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=7"
+          },
+          {
+            "claim": "部分单独任务从完整微调中获益更多，因此仅适配解码器并不能在所有任务上替代完整微调。",
+            "page": 5,
+            "quote": "Although some individual tasks benefited more from full fine-tuning, adapting only the decoder is often sufficient.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=5"
+          },
+          {
+            "claim": "分割性能在作者测试的最长预训练时长下仍在改善，进一步扩展预训练是否继续带来收益值得验证。",
+            "page": 2,
+            "quote": "For segmentation, performance is still improving at the longest pretraining duration we tested, suggesting that further scaling could yield additional gains.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=2"
+          },
+          {
+            "claim": "编辑推断：规划预训练预算时，应分别考察模型规模、训练时长与独立数据量，不能把扩大数据覆盖直接等同于性能提升。",
+            "page": 2,
+            "quote": "Transformers improve consistently with model size and pretraining duration, most strongly for segmentation, whereas convolutional encoders trained on the same data gain comparatively little.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=2"
+          },
+          {
+            "claim": "编辑推断：规划预训练预算时，应分别考察模型规模、训练时长与独立数据量，不能把扩大数据覆盖直接等同于性能提升。",
+            "page": 2,
+            "quote": "By contrast, increasing the amount of unique pretraining data yields no consistent gains at fixed sample budgets.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=2"
+          },
+          {
+            "claim": "编辑推断：适配资源有限时，可优先评估冻结编码器方案，再根据任务表现决定是否完整微调，避免默认更新全部参数。",
+            "page": 5,
+            "quote": "Freezing the encoder retained 94–98% of the fine-tuned Dice, while reducing training compute by up to 2.48×.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=5"
+          },
+          {
+            "claim": "编辑推断：适配资源有限时，可优先评估冻结编码器方案，再根据任务表现决定是否完整微调，避免默认更新全部参数。",
+            "page": 5,
+            "quote": "Although some individual tasks benefited more from full fine-tuning, adapting only the decoder is often sufficient.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=5"
+          },
+          {
+            "claim": "编辑推断：通用医学影像编码器的评测宜同时覆盖分类与分割，并区分完整数据、少样本及域外设置，避免单一协议掩盖能力差异。",
+            "page": 2,
+            "quote": "The evaluation comprises 13 classification and 17 segmentation tasks over six evaluation settings: both classification and segmentation were evaluated in-distribution (ID) and out-of-distribution (OOD), and segmentation was addi- tionally evaluated with the full training data and within a few-shot regime.",
+            "source": "https://arxiv.org/pdf/2612.07385v1#page=2"
+          }
+        ],
+        "model": "gpt-6.1-sol",
+        "prompt_version": "3d-seg-reading-v4",
+        "generated_at": "2026-12-08T05:21:43Z",
+        "human_approved": false,
+        "stale": false,
+        "source_hash": "c1ce1fc4ea7231c3429d3e791463b38d4ea7e88e5faf4d3a4eade744f4610bcb",
+        "scope": "pdf-evidence",
+        "input_pages": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
     }
   },
   "queries": {
     "domain-adaptation": {
       "query_hash": "52a0e3ccb5dcd110a89f76d62f205b770feabd580d61865036a2d120984fe103",
-      "completed_until": "2026-12-06T22:53:26Z",
-      "last_success": "2026-12-06T22:53:26Z"
+      "completed_until": "2026-12-08T05:20:45Z",
+      "last_success": "2026-12-08T05:20:45Z"
     },
     "domain-generalization": {
       "query_hash": "34da850c85904e713808457a261b5e71ec38af5f1ba43ae66b255e7ccec87643",
-      "completed_until": "2026-12-06T22:53:26Z",
-      "last_success": "2026-12-06T22:53:26Z"
+      "completed_until": "2026-12-08T05:20:45Z",
+      "last_success": "2026-12-08T05:20:45Z"
     },
     "open-vocabulary": {
       "query_hash": "c8ec8aae43f6a1ec15d3f4d452aee7ff452d90e96c7ce39fd4c7829b000a56e1",
-      "completed_until": "2026-12-06T22:53:26Z",
-      "last_success": "2026-12-06T22:53:26Z"
+      "completed_until": "2026-12-08T05:20:45Z",
+      "last_success": "2026-12-08T05:20:45Z"
     },
     "test-time-adaptation": {
       "query_hash": "c784e33a5515a6f3fe7d2856ccf48db2b801efbc836af1ba5609208716d981ea",
-      "completed_until": "2026-12-06T22:53:26Z",
-      "last_success": "2026-12-06T22:53:26Z"
+      "completed_until": "2026-12-08T05:20:45Z",
+      "last_success": "2026-12-08T05:20:45Z"
     }
   },
   "events": [
@@ -78818,9 +79222,24 @@
       "paper_id": "arxiv:2612.04966",
       "title": "Feature-Mesh: Semantic Mesh Reconstruction for Open-Vocabulary 3D Segmentation within One Minute",
       "at": "2026-12-04T23:27:50Z"
+    },
+    {
+      "key": "beead5297cb4bc9997c1f390",
+      "kind": "discovered",
+      "paper_id": "arxiv:2612.07385",
+      "title": "Scaling Enables Generalist Brain MRI Foundation Models",
+      "at": "2026-12-08T05:20:45Z"
+    },
+    {
+      "key": "3f8447d7cb077ec61af13166",
+      "kind": "revised",
+      "paper_id": "arxiv:2609.17068",
+      "title": "Beyond In-Distribution Metrics: A Systematic Out-of-Distribution Evaluation of Congenital Heart Disease Segmentation",
+      "at": "2026-12-08T05:20:45Z",
+      "previous_version": 2
     }
   ],
-  "revision_cursor": 168,
+  "revision_cursor": 208,
   "runs": [
     {
       "at": "2026-10-13T20:47:44Z",
@@ -82578,55 +82997,108 @@
         }
       ],
       "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
+    },
+    {
+      "at": "2026-12-08T05:20:45Z",
+      "status": "ok",
+      "counts": {
+        "new": 1,
+        "revised": 1,
+        "existing": 0,
+        "metadata": 0,
+        "unchanged": 48,
+        "conflict": 0
+      },
+      "sources": [
+        {
+          "source": "domain-adaptation",
+          "start": "2026-11-29T22:53:26Z",
+          "end": "2026-12-08T05:20:45Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 4
+        },
+        {
+          "source": "domain-generalization",
+          "start": "2026-11-29T22:53:26Z",
+          "end": "2026-12-08T05:20:45Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 1
+        },
+        {
+          "source": "open-vocabulary",
+          "start": "2026-11-29T22:53:26Z",
+          "end": "2026-12-08T05:20:45Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 4
+        },
+        {
+          "source": "test-time-adaptation",
+          "start": "2026-11-29T22:53:26Z",
+          "end": "2026-12-08T05:20:45Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 1
+        },
+        {
+          "source": "known-revisions",
+          "status": "ok",
+          "checked": 40,
+          "total_known": 274
+        }
+      ],
+      "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
     }
   ],
   "zotero_last_run": {
-    "at": "2026-12-06T22:53:26Z",
+    "at": "2026-12-08T05:20:44Z",
     "status": "disabled",
     "added": 0,
     "matched": 0,
     "conflicts": 0
   },
   "last_run": {
-    "at": "2026-12-06T22:53:26Z",
+    "at": "2026-12-08T05:20:45Z",
     "status": "ok",
     "counts": {
-      "new": 0,
-      "revised": 0,
+      "new": 1,
+      "revised": 1,
       "existing": 0,
       "metadata": 0,
-      "unchanged": 49,
+      "unchanged": 48,
       "conflict": 0
     },
     "sources": [
       {
         "source": "domain-adaptation",
-        "start": "2026-11-28T22:46:24Z",
-        "end": "2026-12-06T22:53:26Z",
+        "start": "2026-11-29T22:53:26Z",
+        "end": "2026-12-08T05:20:45Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 3
+        "matched": 4
       },
       {
         "source": "domain-generalization",
-        "start": "2026-11-28T22:46:24Z",
-        "end": "2026-12-06T22:53:26Z",
+        "start": "2026-11-29T22:53:26Z",
+        "end": "2026-12-08T05:20:45Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 1
       },
       {
         "source": "open-vocabulary",
-        "start": "2026-11-28T22:46:24Z",
-        "end": "2026-12-06T22:53:26Z",
+        "start": "2026-11-29T22:53:26Z",
+        "end": "2026-12-08T05:20:45Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 4
       },
       {
         "source": "test-time-adaptation",
-        "start": "2026-11-28T22:46:24Z",
-        "end": "2026-12-06T22:53:26Z",
+        "start": "2026-11-29T22:53:26Z",
+        "end": "2026-12-08T05:20:45Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 1
@@ -82635,17 +83107,17 @@
         "source": "known-revisions",
         "status": "ok",
         "checked": 40,
-        "total_known": 273
+        "total_known": 274
       }
     ],
     "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
   },
-  "last_full_success": "2026-12-06T22:53:26Z",
+  "last_full_success": "2026-12-08T05:20:45Z",
   "llm_last_run": {
-    "at": "2026-12-06T22:53:48Z",
+    "at": "2026-12-08T05:21:07Z",
     "status": "ok",
-    "attempted": 0,
-    "succeeded": 0,
+    "attempted": 2,
+    "succeeded": 2,
     "skipped": [
       {
         "id": "arxiv:2609.16755",
@@ -82660,6 +83132,7 @@
   "llm_budget": {
     "2026-12-01": 4,
     "2026-12-03": 4,
-    "2026-12-04": 3
+    "2026-12-04": 3,
+    "2026-12-08": 2
   }
 }
