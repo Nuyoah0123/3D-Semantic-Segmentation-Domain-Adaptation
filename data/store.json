@@ -20508,7 +20508,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -21005,7 +21005,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -21801,7 +21801,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-04T23:27:50Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -22391,7 +22391,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -22668,7 +22668,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -22981,7 +22981,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -23519,7 +23519,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -23826,7 +23826,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -24046,7 +24046,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -24325,7 +24325,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -24556,7 +24556,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -25224,6 +25224,7 @@
           "2501.13795"
         ],
         "doi": [
+          "10.1109/tmm.2026.3701531",
           "10.48550/arXiv.2501.13795"
         ]
       },
@@ -25237,7 +25238,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -25434,7 +25435,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -25669,7 +25670,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -25961,7 +25962,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -26477,7 +26478,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -26771,7 +26772,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -27055,7 +27056,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -27827,7 +27828,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -28129,7 +28130,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -28380,7 +28381,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-04T23:27:50Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -28699,7 +28700,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -29102,7 +29103,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -29403,7 +29404,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -29938,7 +29939,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -30254,7 +30255,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -30516,7 +30517,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -31389,7 +31390,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-14T19:38:04Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -46806,7 +46807,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T21:00:28Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -47153,7 +47154,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T21:00:28Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -47814,7 +47815,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T21:17:34Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -51016,7 +51017,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-17T07:30:19Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -51612,7 +51613,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-17T07:30:19Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -51820,7 +51821,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-17T07:30:19Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -52846,7 +52847,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-17T08:02:05Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -53409,7 +53410,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-17T08:02:05Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -61247,7 +61248,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-20T19:32:20Z",
-      "last_seen": "2026-12-04T23:27:50Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -64105,7 +64106,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-21T19:31:10Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -64382,7 +64383,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-21T19:31:10Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -64662,7 +64663,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-21T19:31:10Z",
-      "last_seen": "2026-12-05T22:46:24Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -77268,7 +77269,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-09T02:02:49Z",
-      "last_seen": "2026-12-12T08:22:41Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -77667,7 +77668,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-09T02:02:49Z",
-      "last_seen": "2026-12-12T08:22:41Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -78199,7 +78200,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-12T08:22:41Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -78431,7 +78432,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-12T08:22:41Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -78734,7 +78735,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-12T08:22:41Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -79043,7 +79044,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-12T08:22:41Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -79332,7 +79333,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-12T08:22:41Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -79639,7 +79640,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-12T08:22:41Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -79971,7 +79972,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-11T08:10:52Z",
-      "last_seen": "2026-12-12T08:22:41Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -80263,7 +80264,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-11T08:10:52Z",
-      "last_seen": "2026-12-12T08:22:41Z",
+      "last_seen": "2026-12-13T06:35:09Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -80547,23 +80548,23 @@
   "queries": {
     "domain-adaptation": {
       "query_hash": "52a0e3ccb5dcd110a89f76d62f205b770feabd580d61865036a2d120984fe103",
-      "completed_until": "2026-12-12T08:22:41Z",
-      "last_success": "2026-12-12T08:22:41Z"
+      "completed_until": "2026-12-13T06:35:09Z",
+      "last_success": "2026-12-13T06:35:09Z"
     },
     "domain-generalization": {
       "query_hash": "34da850c85904e713808457a261b5e71ec38af5f1ba43ae66b255e7ccec87643",
-      "completed_until": "2026-12-12T08:22:41Z",
-      "last_success": "2026-12-12T08:22:41Z"
+      "completed_until": "2026-12-13T06:35:09Z",
+      "last_success": "2026-12-13T06:35:09Z"
     },
     "open-vocabulary": {
       "query_hash": "c8ec8aae43f6a1ec15d3f4d452aee7ff452d90e96c7ce39fd4c7829b000a56e1",
-      "completed_until": "2026-12-12T08:22:41Z",
-      "last_success": "2026-12-12T08:22:41Z"
+      "completed_until": "2026-12-13T06:35:09Z",
+      "last_success": "2026-12-13T06:35:09Z"
     },
     "test-time-adaptation": {
       "query_hash": "c784e33a5515a6f3fe7d2856ccf48db2b801efbc836af1ba5609208716d981ea",
-      "completed_until": "2026-12-12T08:22:41Z",
-      "last_success": "2026-12-12T08:22:41Z"
+      "completed_until": "2026-12-13T06:35:09Z",
+      "last_success": "2026-12-13T06:35:09Z"
     }
   },
   "events": [
@@ -82650,7 +82651,7 @@
       "at": "2026-12-11T08:10:52Z"
     }
   ],
-  "revision_cursor": 85,
+  "revision_cursor": 125,
   "runs": [
     {
       "at": "2026-10-13T20:47:44Z",
@@ -86673,55 +86674,108 @@
         }
       ],
       "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
+    },
+    {
+      "at": "2026-12-13T06:35:09Z",
+      "status": "ok",
+      "counts": {
+        "new": 0,
+        "revised": 0,
+        "existing": 0,
+        "metadata": 0,
+        "unchanged": 50,
+        "conflict": 0
+      },
+      "sources": [
+        {
+          "source": "domain-adaptation",
+          "start": "2026-12-05T08:22:41Z",
+          "end": "2026-12-13T06:35:09Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 3
+        },
+        {
+          "source": "domain-generalization",
+          "start": "2026-12-05T08:22:41Z",
+          "end": "2026-12-13T06:35:09Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 1
+        },
+        {
+          "source": "open-vocabulary",
+          "start": "2026-12-05T08:22:41Z",
+          "end": "2026-12-13T06:35:09Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 6
+        },
+        {
+          "source": "test-time-adaptation",
+          "start": "2026-12-05T08:22:41Z",
+          "end": "2026-12-13T06:35:09Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 0
+        },
+        {
+          "source": "known-revisions",
+          "status": "ok",
+          "checked": 40,
+          "total_known": 285
+        }
+      ],
+      "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
     }
   ],
   "zotero_last_run": {
-    "at": "2026-12-12T08:22:41Z",
+    "at": "2026-12-13T06:35:09Z",
     "status": "disabled",
     "added": 0,
     "matched": 0,
     "conflicts": 0
   },
   "last_run": {
-    "at": "2026-12-12T08:22:41Z",
+    "at": "2026-12-13T06:35:09Z",
     "status": "ok",
     "counts": {
       "new": 0,
       "revised": 0,
       "existing": 0,
       "metadata": 0,
-      "unchanged": 52,
+      "unchanged": 50,
       "conflict": 0
     },
     "sources": [
       {
         "source": "domain-adaptation",
-        "start": "2026-12-04T08:10:52Z",
-        "end": "2026-12-12T08:22:41Z",
+        "start": "2026-12-05T08:22:41Z",
+        "end": "2026-12-13T06:35:09Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 4
+        "matched": 3
       },
       {
         "source": "domain-generalization",
-        "start": "2026-12-04T08:10:52Z",
-        "end": "2026-12-12T08:22:41Z",
+        "start": "2026-12-05T08:22:41Z",
+        "end": "2026-12-13T06:35:09Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 1
       },
       {
         "source": "open-vocabulary",
-        "start": "2026-12-04T08:10:52Z",
-        "end": "2026-12-12T08:22:41Z",
+        "start": "2026-12-05T08:22:41Z",
+        "end": "2026-12-13T06:35:09Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 7
+        "matched": 6
       },
       {
         "source": "test-time-adaptation",
-        "start": "2026-12-04T08:10:52Z",
-        "end": "2026-12-12T08:22:41Z",
+        "start": "2026-12-05T08:22:41Z",
+        "end": "2026-12-13T06:35:09Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 0
@@ -86735,9 +86789,9 @@
     ],
     "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
   },
-  "last_full_success": "2026-12-12T08:22:41Z",
+  "last_full_success": "2026-12-13T06:35:09Z",
   "llm_last_run": {
-    "at": "2026-12-12T08:23:03Z",
+    "at": "2026-12-13T06:35:31Z",
     "status": "ok",
     "attempted": 0,
     "succeeded": 0,
