@@ -1657,7 +1657,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -1913,7 +1913,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -2265,7 +2265,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -2555,7 +2555,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -3719,7 +3719,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -7567,7 +7567,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -7812,7 +7812,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -8084,7 +8084,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -8345,7 +8345,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -8684,7 +8684,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -31881,7 +31881,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -32137,7 +32137,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -32441,7 +32441,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -33009,7 +33009,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -34527,7 +34527,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -35600,7 +35600,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-12-06T22:53:26Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -36053,8 +36053,8 @@
       ],
       "abstract": "Semantic segmentation of 3D geospatial point clouds is fundamental to remote sensing applications, yet domain shifts caused by regional and acquisition-related variations often degrade model performance. Although domain adaptation can mitigate such shifts, existing methods typically require access to source-domain data, which is often infeasible due to privacy concerns and regulatory policies. To address this, we propose LoGo (Local-Global Dual-Consensus), a novel source-free unsupervised domain adaptation (SFUDA) framework requiring only a pretrained model and unlabeled target data. At the local level, we introduce a class-balanced prototype estimation module that ensures that robust feature prototypes can be generated even for sample-scarce tail classes, effectively mitigating the feature collapse caused by long-tailed distributions. At the global level, we introduce an optimal transport-based global distribution alignment module that formulates pseudo-label assignment as a global optimization problem, effectively correcting the over-dominance of head classes inherent in local greedy assignments, and thereby preventing model predictions from being severely biased towards majority classes. Finally, we propose a dual-consistency pseudo-label filtering mechanism that retains only high-confidence pseudo-labels where local multi-augmented ensemble predictions align with global optimal transport assignments for self-training. Extensive experiments on two challenging benchmarks, encompassing cross-scene and cross-sensor settings, demonstrate that LoGo consistently outperforms existing state-of-the-art methods. The source code is available at https://github.com/GYproject/LoGo-SFUDA.",
       "published": "2026-01-13T09:37:57Z",
-      "updated": "2026-05-26T01:48:14Z",
-      "version": 2,
+      "updated": "2026-12-14T09:29:11Z",
+      "version": 3,
       "identifiers": {
         "arxiv": [
           "2601.08375"
@@ -36073,7 +36073,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -36099,168 +36099,167 @@
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
-      "versions": [],
+      "versions": [
+        {
+          "title": "Source-Free Domain Adaptation for Geospatial Point Cloud Semantic Segmentation",
+          "version": 2,
+          "updated": "2026-05-26T01:48:14Z",
+          "published": "2026-01-13T09:37:57Z"
+        }
+      ],
       "ai_draft": {
-        "summary_zh": "论文研究无源无监督域适应（SFUDA）下的地理空间点云语义分割，目标是在无法访问源域数据、仅有预训练模型和无标注目标域数据时，应对跨场景与跨传感器域偏移。作者提出 LoGo，并报告其在涵盖摄影测量、ALS 和 MLS 的基准上取得优于现有方法的表现。",
+        "summary_zh": "论文研究地理空间点云语义分割的源数据不可访问无监督域适应：仅利用预训练模型和无标签目标数据，应对跨场景、跨传感器偏移。作者提出LoGo，将类别平衡的局部原型估计、最优传输全局分布对齐与局部—全局共识伪标签筛选结合。作者报告其在覆盖跨场景和跨传感器设置的基准上优于已有最先进方法；所给句子未说明具体性能数值。",
         "problem": {
-          "text": "论文关注地理空间点云语义分割中的无源域适应问题：源域数据因隐私、安全、带宽或存储限制不可访问，使用者通常只能获得预训练源模型和无标注目标域数据。任务还面临跨场景差异、跨传感器差异及显著长尾类别分布，导致源模型在异构目标域上性能下降，尾部类别容易被忽略。",
+          "text": "解决地理空间点云语义分割中域偏移与源数据不可访问并存的问题。任务属于源数据不可访问的无监督域适应（SFUDA），适应阶段仅有预训练模型和无标签目标数据，关注跨场景变化与跨传感器差异，而非域泛化、测试时适应或开放词汇分割。",
           "evidence": [
             {
               "page": 1,
-              "quote": "In geospatial data, such domain shift mainly arises from mitigate such shifts, existing methods typically require access to source-domain data, which is often infeasible due to privacy two sources: cross-scene variations and cross-sensor discrep- concerns and regulatory policies."
+              "quote": "Optimal transport To address this, we propose LoGo (Local–Global dual-consensus), a novel source-free unsupervised domain adaptation (SFUDA) framework requiring only a pre-trained model and unlabeled target data.Dec At the local level, we introduce a class-balanced prototype estimation module that ensures that robust f"
             },
             {
               "page": 1,
-              "quote": "Di Cao is with the Zhengzhou Institute for Advanced Research of Henan Second, geospatial scenes suffer from pronounced class imbal- Polytechnic University, Henan Polytechnic University, Zhengzhou 451464, China."
+              "quote": "To address both domain shift and source-data geospatial data, such domain shift mainly arises from two inaccessibility, Source-Free Domain Adaptation (SFUDA) sources: cross-scene variations and cross-sensor discrepan- has emerged as a promising alternative."
             }
           ]
         },
         "method": {
-          "text": "作者提出 LoGo（Local–Global Dual-Consensus）SFUDA 框架。方法以类别均衡的局部原型估计挖掘高置信类内锚点，并利用基于最优传输的全局分布约束校正局部伪标签分配偏差；随后仅保留局部集成预测与全局最优传输分配共同支持的伪标签，用于自训练，从而抑制长尾偏置和伪标签噪声。",
+          "text": "LoGo采用局部—全局双共识框架：以类别平衡的局部原型估计构建局部语义参照，并结合基于最优传输的全局分布对齐；伪标签筛选仅保留局部集成预测与全局最优传输分配一致的标签，用以抑制自训练中的噪声传播。",
           "evidence": [
             {
               "page": 2,
-              "quote": "For pseudo-label tions, effectively reducing domain discrepancy through feature generation, LoGo introduces Class-Balanced Local Prototype alignment."
+              "quote": "Alternatively, self- • We propose LoGo, a Local-Global Dual-Consensus training methods iteratively optimize models using pseudo- framework that combines class-balanced local proto- labels (Yang et al., 2021, 2022; Tanwisuth et al., 2021; type estimation with Optimal-Transport-based global Karim et al., 2023; Zhao et al"
             },
             {
               "page": 2,
-              "quote": "To preserve spatial se- incorporates global distribution constraints via Optimal Trans- mantic continuity, ConDA [22] leverages the spatial structure port (OT), where Sinkhorn-based alignment corrects the bias of Range View (RV) images by constructing an intermediate of local assignments using global class priors."
+              "quote": "Finally, Local-Global Dual-Consensus Adaptation Filtering retains only pseudo-labels consistently supported Conventional UDA requires simultaneous access to source by both local ensemble predictions and global OT assign- and target data, which is often impractical in remote sens- ments, thereby suppressing noise propag"
             }
           ]
         },
         "findings": [
           {
-            "text": "作者报告称，LoGo 在涵盖跨场景和跨传感器设置的两个基准上均稳定优于现有先进方法。",
+            "text": "作者报告，LoGo在覆盖跨场景与跨传感器设置的基准实验中优于已有最先进方法。所给句子未提供具体指标数值或提升幅度。",
             "evidence": [
               {
                 "page": 1,
-                "quote": "Extensive experiments on two and remote sensing applications, where source data may be challenging benchmarks, encompassing cross-scene and cross- inaccessible due to national security, commercial sensitiv- sensor settings, demonstrate that LoGo consistently outperforms ity, or privacy regulations."
-              },
-              {
-                "page": 1,
-                "quote": "In such cases, end-users usually existing state-of-the-art methods."
-              }
-            ]
-          },
-          {
-            "text": "实验覆盖摄影测量、ALS 和 MLS 数据，作者据此报告 LoGo 达到当前最先进的性能，并展示了其在地理空间制图中的有效性。",
-            "evidence": [
-              {
-                "page": 2,
-                "quote": "To address domain shift in urban MLS caused by • We conduct extensive experiments on two benchmarks varying urban morphologies (e.g., building height), Luo et spanning Photogrammetry, ALS, and MLS data, where al. [10] design a Point-wise Attention Transformation Mod- LoGo achieves state-of-the-art performance and demon"
-              },
-              {
-                "page": 2,
-                "quote": "Subsequently, combined with Maximum Classifier geospatial mapping."
+                "quote": "Extensive experiments on two challenging benchmarks, encompassing cross-scene and cross-sensor settings, demonstrate that LoGo outperforms existing state-of-the-art methods."
               }
             ]
           }
         ],
-        "open_problems": [
-          {
-            "text": "作者指出，面向异构地理空间点云的源无关适应仍处于较早阶段，相关研究和适用方法仍不充分。",
-            "evidence": [
-              {
-                "page": 3,
-                "quote": "For geospatial point clouds, source-free adaptation remains 2) Parameter-Efficient Mean-Teacher Architecture: To at an early stage."
-              }
-            ],
-            "kind": "future-work"
-          }
-        ],
+        "open_problems": [],
         "insights": [
           {
-            "text": "编辑推断：评估地理空间点云域适应时，应将跨场景与跨传感器偏移分开报告，避免把不同来源的域差异混为一谈。",
-            "evidence": []
+            "text": "编辑推断：面对类别不平衡的目标域，可考虑联合使用局部类别原型与全局分布约束，而非仅依赖逐点局部预测生成伪标签。",
+            "evidence": [
+              {
+                "page": 2,
+                "quote": "Alternatively, self- • We propose LoGo, a Local-Global Dual-Consensus training methods iteratively optimize models using pseudo- framework that combines class-balanced local proto- labels (Yang et al., 2021, 2022; Tanwisuth et al., 2021; type estimation with Optimal-Transport-based global Karim et al., 2023; Zhao et al"
+              },
+              {
+                "page": 2,
+                "quote": "DT-ST stabilizes distribution alignment to reduce long-tailed class bias the direction of model evolution by introducing a dynamic and pseudo-label noise."
+              }
+            ]
           },
           {
-            "text": "编辑推断：在源数据不可访问且类别长尾明显的条件下，可优先考虑结合局部类别表征、全局分布约束与多重一致性筛选的伪标签策略。",
-            "evidence": []
+            "text": "编辑推断：伪标签筛选可利用局部预测与全局分配的一致性作为可靠性依据，为自训练中的噪声控制提供方法选型参考。",
+            "evidence": [
+              {
+                "page": 1,
+                "quote": "Finally, we propose a dual-consistency pseudo-label filtering mechanism that retains only high-confidence pseudo-labels where local multi-augmented ensemble predictions align with global optimal transport assignments for self-training."
+              }
+            ]
           },
           {
-            "text": "编辑推断：后续研究应继续关注异构地理空间点云中的无源适应，而不应仅沿用自动驾驶场景中的域适应假设。",
-            "evidence": []
+            "text": "编辑推断：阅读迁移结果时应区分数据生成方式与传感器差异；合成摄影测量点云到真实无人机激光点云的结果，不宜直接视为纯真实场景间迁移的证据。",
+            "evidence": [
+              {
+                "page": 8,
+                "quote": "Analysis on STPLS3D →H3D Rotation: rotating the point cloud around the vertical axis Table 1 details the transfer results from synthetic pho- (Z-axis) by an angle uniformly sampled from [0, 2𝜋]; (2) togrammetric point clouds to real-world UAV LiDAR data."
+              }
+            ]
           }
         ],
         "role": {
-          "setting": "源域有标注预训练模型，目标域无标注且不可访问源数据；采用闭集SFUDA设定，应对跨场景与跨传感器偏移。",
-          "supervision": "源模型在源域通过标准监督训练；适应阶段仅使用无标注目标域数据，依靠伪标签自训练。",
-          "modalities": "三维地理空间点云，涉及摄影测量、机载激光扫描（ALS）和移动激光扫描（MLS）。",
-          "datasets": "使用两个基准开展实验，覆盖摄影测量、ALS和MLS；具体基准名称未说明。",
-          "evaluation": "与现有先进方法进行比较，并报告跨场景和跨传感器设置下的分割表现；具体指标和评测协议未说明。"
+          "setting": "地理空间点云语义分割的SFUDA；源域→目标域为STPLS3D→H3D、DALES→Toronto-3D，覆盖跨场景与跨传感器偏移。",
+          "supervision": "适应阶段仅使用预训练源模型与无标签目标数据，不访问源数据；通过筛选后的伪标签自训练。源模型预训练监督细节未说明。",
+          "modalities": "摄影测量点云与激光雷达点云，涉及机载激光扫描（ALS）、移动激光扫描（MLS）及无人机激光扫描。",
+          "datasets": "STPLS3D、H3D、DALES、Toronto-3D（T3D）；STPLS3D→H3D被描述为合成摄影测量点云到真实无人机激光点云的迁移。",
+          "evaluation": "采用STPLS3D→H3D与DALES→T3D迁移协议；报告与已有方法的比较。具体评测指标、性能数值及完整数据划分未说明。"
         },
         "evidence": [
           {
-            "claim": "论文关注地理空间点云语义分割中的无源域适应问题：源域数据因隐私、安全、带宽或存储限制不可访问，使用者通常只能获得预训练源模型和无标注目标域数据。任务还面临跨场景差异、跨传感器差异及显著长尾类别分布，导致源模型在异构目标域上性能下降，尾部类别容易被忽略。",
+            "claim": "解决地理空间点云语义分割中域偏移与源数据不可访问并存的问题。任务属于源数据不可访问的无监督域适应（SFUDA），适应阶段仅有预训练模型和无标签目标数据，关注跨场景变化与跨传感器差异，而非域泛化、测试时适应或开放词汇分割。",
             "page": 1,
-            "quote": "In geospatial data, such domain shift mainly arises from mitigate such shifts, existing methods typically require access to source-domain data, which is often infeasible due to privacy two sources: cross-scene variations and cross-sensor discrep- concerns and regulatory policies.",
-            "source": "https://arxiv.org/pdf/2601.08375v2#page=1"
+            "quote": "Optimal transport To address this, we propose LoGo (Local–Global dual-consensus), a novel source-free unsupervised domain adaptation (SFUDA) framework requiring only a pre-trained model and unlabeled target data.Dec At the local level, we introduce a class-balanced prototype estimation module that ensures that robust f",
+            "source": "https://arxiv.org/pdf/2601.08375v3#page=1"
           },
           {
-            "claim": "论文关注地理空间点云语义分割中的无源域适应问题：源域数据因隐私、安全、带宽或存储限制不可访问，使用者通常只能获得预训练源模型和无标注目标域数据。任务还面临跨场景差异、跨传感器差异及显著长尾类别分布，导致源模型在异构目标域上性能下降，尾部类别容易被忽略。",
+            "claim": "解决地理空间点云语义分割中域偏移与源数据不可访问并存的问题。任务属于源数据不可访问的无监督域适应（SFUDA），适应阶段仅有预训练模型和无标签目标数据，关注跨场景变化与跨传感器差异，而非域泛化、测试时适应或开放词汇分割。",
             "page": 1,
-            "quote": "Di Cao is with the Zhengzhou Institute for Advanced Research of Henan Second, geospatial scenes suffer from pronounced class imbal- Polytechnic University, Henan Polytechnic University, Zhengzhou 451464, China.",
-            "source": "https://arxiv.org/pdf/2601.08375v2#page=1"
+            "quote": "To address both domain shift and source-data geospatial data, such domain shift mainly arises from two inaccessibility, Source-Free Domain Adaptation (SFUDA) sources: cross-scene variations and cross-sensor discrepan- has emerged as a promising alternative.",
+            "source": "https://arxiv.org/pdf/2601.08375v3#page=1"
           },
           {
-            "claim": "作者提出 LoGo（Local–Global Dual-Consensus）SFUDA 框架。方法以类别均衡的局部原型估计挖掘高置信类内锚点，并利用基于最优传输的全局分布约束校正局部伪标签分配偏差；随后仅保留局部集成预测与全局最优传输分配共同支持的伪标签，用于自训练，从而抑制长尾偏置和伪标签噪声。",
+            "claim": "LoGo采用局部—全局双共识框架：以类别平衡的局部原型估计构建局部语义参照，并结合基于最优传输的全局分布对齐；伪标签筛选仅保留局部集成预测与全局最优传输分配一致的标签，用以抑制自训练中的噪声传播。",
             "page": 2,
-            "quote": "For pseudo-label tions, effectively reducing domain discrepancy through feature generation, LoGo introduces Class-Balanced Local Prototype alignment.",
-            "source": "https://arxiv.org/pdf/2601.08375v2#page=2"
+            "quote": "Alternatively, self- • We propose LoGo, a Local-Global Dual-Consensus training methods iteratively optimize models using pseudo- framework that combines class-balanced local proto- labels (Yang et al., 2021, 2022; Tanwisuth et al., 2021; type estimation with Optimal-Transport-based global Karim et al., 2023; Zhao et al",
+            "source": "https://arxiv.org/pdf/2601.08375v3#page=2"
           },
           {
-            "claim": "作者提出 LoGo（Local–Global Dual-Consensus）SFUDA 框架。方法以类别均衡的局部原型估计挖掘高置信类内锚点，并利用基于最优传输的全局分布约束校正局部伪标签分配偏差；随后仅保留局部集成预测与全局最优传输分配共同支持的伪标签，用于自训练，从而抑制长尾偏置和伪标签噪声。",
+            "claim": "LoGo采用局部—全局双共识框架：以类别平衡的局部原型估计构建局部语义参照，并结合基于最优传输的全局分布对齐；伪标签筛选仅保留局部集成预测与全局最优传输分配一致的标签，用以抑制自训练中的噪声传播。",
             "page": 2,
-            "quote": "To preserve spatial se- incorporates global distribution constraints via Optimal Trans- mantic continuity, ConDA [22] leverages the spatial structure port (OT), where Sinkhorn-based alignment corrects the bias of Range View (RV) images by constructing an intermediate of local assignments using global class priors.",
-            "source": "https://arxiv.org/pdf/2601.08375v2#page=2"
+            "quote": "Finally, Local-Global Dual-Consensus Adaptation Filtering retains only pseudo-labels consistently supported Conventional UDA requires simultaneous access to source by both local ensemble predictions and global OT assign- and target data, which is often impractical in remote sens- ments, thereby suppressing noise propag",
+            "source": "https://arxiv.org/pdf/2601.08375v3#page=2"
           },
           {
-            "claim": "作者报告称，LoGo 在涵盖跨场景和跨传感器设置的两个基准上均稳定优于现有先进方法。",
+            "claim": "作者报告，LoGo在覆盖跨场景与跨传感器设置的基准实验中优于已有最先进方法。所给句子未提供具体指标数值或提升幅度。",
             "page": 1,
-            "quote": "Extensive experiments on two and remote sensing applications, where source data may be challenging benchmarks, encompassing cross-scene and cross- inaccessible due to national security, commercial sensitiv- sensor settings, demonstrate that LoGo consistently outperforms ity, or privacy regulations.",
-            "source": "https://arxiv.org/pdf/2601.08375v2#page=1"
+            "quote": "Extensive experiments on two challenging benchmarks, encompassing cross-scene and cross-sensor settings, demonstrate that LoGo outperforms existing state-of-the-art methods.",
+            "source": "https://arxiv.org/pdf/2601.08375v3#page=1"
           },
           {
-            "claim": "作者报告称，LoGo 在涵盖跨场景和跨传感器设置的两个基准上均稳定优于现有先进方法。",
+            "claim": "编辑推断：面对类别不平衡的目标域，可考虑联合使用局部类别原型与全局分布约束，而非仅依赖逐点局部预测生成伪标签。",
+            "page": 2,
+            "quote": "Alternatively, self- • We propose LoGo, a Local-Global Dual-Consensus training methods iteratively optimize models using pseudo- framework that combines class-balanced local proto- labels (Yang et al., 2021, 2022; Tanwisuth et al., 2021; type estimation with Optimal-Transport-based global Karim et al., 2023; Zhao et al",
+            "source": "https://arxiv.org/pdf/2601.08375v3#page=2"
+          },
+          {
+            "claim": "编辑推断：面对类别不平衡的目标域，可考虑联合使用局部类别原型与全局分布约束，而非仅依赖逐点局部预测生成伪标签。",
+            "page": 2,
+            "quote": "DT-ST stabilizes distribution alignment to reduce long-tailed class bias the direction of model evolution by introducing a dynamic and pseudo-label noise.",
+            "source": "https://arxiv.org/pdf/2601.08375v3#page=2"
+          },
+          {
+            "claim": "编辑推断：伪标签筛选可利用局部预测与全局分配的一致性作为可靠性依据，为自训练中的噪声控制提供方法选型参考。",
             "page": 1,
-            "quote": "In such cases, end-users usually existing state-of-the-art methods.",
-            "source": "https://arxiv.org/pdf/2601.08375v2#page=1"
+            "quote": "Finally, we propose a dual-consistency pseudo-label filtering mechanism that retains only high-confidence pseudo-labels where local multi-augmented ensemble predictions align with global optimal transport assignments for self-training.",
+            "source": "https://arxiv.org/pdf/2601.08375v3#page=1"
           },
           {
-            "claim": "实验覆盖摄影测量、ALS 和 MLS 数据，作者据此报告 LoGo 达到当前最先进的性能，并展示了其在地理空间制图中的有效性。",
-            "page": 2,
-            "quote": "To address domain shift in urban MLS caused by • We conduct extensive experiments on two benchmarks varying urban morphologies (e.g., building height), Luo et spanning Photogrammetry, ALS, and MLS data, where al. [10] design a Point-wise Attention Transformation Mod- LoGo achieves state-of-the-art performance and demon",
-            "source": "https://arxiv.org/pdf/2601.08375v2#page=2"
-          },
-          {
-            "claim": "实验覆盖摄影测量、ALS 和 MLS 数据，作者据此报告 LoGo 达到当前最先进的性能，并展示了其在地理空间制图中的有效性。",
-            "page": 2,
-            "quote": "Subsequently, combined with Maximum Classifier geospatial mapping.",
-            "source": "https://arxiv.org/pdf/2601.08375v2#page=2"
-          },
-          {
-            "claim": "作者指出，面向异构地理空间点云的源无关适应仍处于较早阶段，相关研究和适用方法仍不充分。",
-            "page": 3,
-            "quote": "For geospatial point clouds, source-free adaptation remains 2) Parameter-Efficient Mean-Teacher Architecture: To at an early stage.",
-            "source": "https://arxiv.org/pdf/2601.08375v2#page=3"
+            "claim": "编辑推断：阅读迁移结果时应区分数据生成方式与传感器差异；合成摄影测量点云到真实无人机激光点云的结果，不宜直接视为纯真实场景间迁移的证据。",
+            "page": 8,
+            "quote": "Analysis on STPLS3D →H3D Rotation: rotating the point cloud around the vertical axis Table 1 details the transfer results from synthetic pho- (Z-axis) by an angle uniformly sampled from [0, 2𝜋]; (2) togrammetric point clouds to real-world UAV LiDAR data.",
+            "source": "https://arxiv.org/pdf/2601.08375v3#page=8"
           }
         ],
         "model": "gpt-6.1-sol",
         "prompt_version": "3d-seg-reading-v4",
-        "generated_at": "2026-10-17T06:04:36Z",
+        "generated_at": "2026-12-15T12:58:41Z",
         "human_approved": false,
         "stale": false,
-        "source_hash": "09c665c24de1d38e8c8befec7b749e806b7a2449dcd766836d59128c21b73be5",
+        "source_hash": "3d50c7629e7f4950f423ff052940092b068e2887586f79c533a7c8d2ba2dfc94",
         "scope": "pdf-evidence",
         "input_pages": [
           1,
           2,
-          3,
-          5,
           6,
-          7,
           8,
-          9
+          9,
+          10,
+          11,
+          12,
+          13
         ]
       }
     },
@@ -37167,7 +37166,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -38142,7 +38141,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -38459,7 +38458,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -39292,7 +39291,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-12-06T22:53:26Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -40141,7 +40140,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -40455,7 +40454,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -41007,7 +41006,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-12-06T22:53:26Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -42546,7 +42545,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -42804,7 +42803,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-15T19:20:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -43342,7 +43341,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -43594,7 +43593,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -43861,7 +43860,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -44182,7 +44181,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -44453,7 +44452,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -44764,7 +44763,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -45064,7 +45063,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -45360,7 +45359,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -45620,7 +45619,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -45937,7 +45936,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -46231,7 +46230,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -48384,7 +48383,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-17T03:33:33Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -48934,7 +48933,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-17T03:33:33Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -54015,7 +54014,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-17T17:54:45Z",
-      "last_seen": "2026-12-08T05:20:45Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -77269,7 +77268,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-09T02:02:49Z",
-      "last_seen": "2026-12-14T06:40:35Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -77668,7 +77667,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-09T02:02:49Z",
-      "last_seen": "2026-12-14T06:40:35Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -78200,7 +78199,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-14T06:40:35Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -78432,7 +78431,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-14T06:40:35Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -78735,7 +78734,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-14T06:40:35Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -79044,7 +79043,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-14T06:40:35Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -79333,7 +79332,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-14T06:40:35Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -79640,7 +79639,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-14T06:40:35Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -79972,7 +79971,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-11T08:10:52Z",
-      "last_seen": "2026-12-14T06:40:35Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -80264,7 +80263,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-11T08:10:52Z",
-      "last_seen": "2026-12-14T06:40:35Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -80573,7 +80572,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-14T06:40:35Z",
-      "last_seen": "2026-12-14T06:40:35Z",
+      "last_seen": "2026-12-15T12:57:50Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -80851,23 +80850,23 @@
   "queries": {
     "domain-adaptation": {
       "query_hash": "52a0e3ccb5dcd110a89f76d62f205b770feabd580d61865036a2d120984fe103",
-      "completed_until": "2026-12-14T06:40:35Z",
-      "last_success": "2026-12-14T06:40:35Z"
+      "completed_until": "2026-12-15T12:57:50Z",
+      "last_success": "2026-12-15T12:57:50Z"
     },
     "domain-generalization": {
       "query_hash": "34da850c85904e713808457a261b5e71ec38af5f1ba43ae66b255e7ccec87643",
-      "completed_until": "2026-12-14T06:40:35Z",
-      "last_success": "2026-12-14T06:40:35Z"
+      "completed_until": "2026-12-15T12:57:50Z",
+      "last_success": "2026-12-15T12:57:50Z"
     },
     "open-vocabulary": {
       "query_hash": "c8ec8aae43f6a1ec15d3f4d452aee7ff452d90e96c7ce39fd4c7829b000a56e1",
-      "completed_until": "2026-12-14T06:40:35Z",
-      "last_success": "2026-12-14T06:40:35Z"
+      "completed_until": "2026-12-15T12:57:50Z",
+      "last_success": "2026-12-15T12:57:50Z"
     },
     "test-time-adaptation": {
       "query_hash": "c784e33a5515a6f3fe7d2856ccf48db2b801efbc836af1ba5609208716d981ea",
-      "completed_until": "2026-12-14T06:40:35Z",
-      "last_success": "2026-12-14T06:40:35Z"
+      "completed_until": "2026-12-15T12:57:50Z",
+      "last_success": "2026-12-15T12:57:50Z"
     }
   },
   "events": [
@@ -82959,9 +82958,17 @@
       "paper_id": "arxiv:2612.18174",
       "title": "ZETA-NAV: Zero-Shot Traversability-Aware Navigation for Uncertain Off-Road Environments",
       "at": "2026-12-14T06:40:35Z"
+    },
+    {
+      "key": "806139c6ceadf96ddc80701a",
+      "kind": "revised",
+      "paper_id": "W0048",
+      "title": "Source-Free Domain Adaptation for Geospatial Point Cloud Semantic Segmentation",
+      "at": "2026-12-15T12:57:50Z",
+      "previous_version": 2
     }
   ],
-  "revision_cursor": 165,
+  "revision_cursor": 205,
   "runs": [
     {
       "at": "2026-10-13T20:47:44Z",
@@ -87090,21 +87097,74 @@
         }
       ],
       "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
+    },
+    {
+      "at": "2026-12-15T12:57:50Z",
+      "status": "ok",
+      "counts": {
+        "new": 0,
+        "revised": 1,
+        "existing": 0,
+        "metadata": 0,
+        "unchanged": 50,
+        "conflict": 0
+      },
+      "sources": [
+        {
+          "source": "domain-adaptation",
+          "start": "2026-12-07T06:40:35Z",
+          "end": "2026-12-15T12:57:50Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 3
+        },
+        {
+          "source": "domain-generalization",
+          "start": "2026-12-07T06:40:35Z",
+          "end": "2026-12-15T12:57:50Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 1
+        },
+        {
+          "source": "open-vocabulary",
+          "start": "2026-12-07T06:40:35Z",
+          "end": "2026-12-15T12:57:50Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 7
+        },
+        {
+          "source": "test-time-adaptation",
+          "start": "2026-12-07T06:40:35Z",
+          "end": "2026-12-15T12:57:50Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 0
+        },
+        {
+          "source": "known-revisions",
+          "status": "ok",
+          "checked": 40,
+          "total_known": 286
+        }
+      ],
+      "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
     }
   ],
   "zotero_last_run": {
-    "at": "2026-12-14T06:40:35Z",
+    "at": "2026-12-15T12:57:50Z",
     "status": "disabled",
     "added": 0,
     "matched": 0,
     "conflicts": 0
   },
   "last_run": {
-    "at": "2026-12-14T06:40:35Z",
+    "at": "2026-12-15T12:57:50Z",
     "status": "ok",
     "counts": {
-      "new": 1,
-      "revised": 0,
+      "new": 0,
+      "revised": 1,
       "existing": 0,
       "metadata": 0,
       "unchanged": 50,
@@ -87113,32 +87173,32 @@
     "sources": [
       {
         "source": "domain-adaptation",
-        "start": "2026-12-06T06:35:09Z",
-        "end": "2026-12-14T06:40:35Z",
+        "start": "2026-12-07T06:40:35Z",
+        "end": "2026-12-15T12:57:50Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 3
       },
       {
         "source": "domain-generalization",
-        "start": "2026-12-06T06:35:09Z",
-        "end": "2026-12-14T06:40:35Z",
+        "start": "2026-12-07T06:40:35Z",
+        "end": "2026-12-15T12:57:50Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 1
       },
       {
         "source": "open-vocabulary",
-        "start": "2026-12-06T06:35:09Z",
-        "end": "2026-12-14T06:40:35Z",
+        "start": "2026-12-07T06:40:35Z",
+        "end": "2026-12-15T12:57:50Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 7
       },
       {
         "source": "test-time-adaptation",
-        "start": "2026-12-06T06:35:09Z",
-        "end": "2026-12-14T06:40:35Z",
+        "start": "2026-12-07T06:40:35Z",
+        "end": "2026-12-15T12:57:50Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 0
@@ -87152,9 +87212,9 @@
     ],
     "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
   },
-  "last_full_success": "2026-12-14T06:40:35Z",
+  "last_full_success": "2026-12-15T12:57:50Z",
   "llm_last_run": {
-    "at": "2026-12-14T06:40:57Z",
+    "at": "2026-12-15T12:58:12Z",
     "status": "ok",
     "attempted": 1,
     "succeeded": 1,
@@ -87177,6 +87237,7 @@
     "2026-12-09": 3,
     "2026-12-10": 7,
     "2026-12-11": 5,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-15": 1
   }
 }
