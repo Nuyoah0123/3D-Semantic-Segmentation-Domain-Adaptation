@@ -365,7 +365,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -670,7 +670,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -931,7 +931,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -1279,7 +1279,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -1657,7 +1657,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -1913,7 +1913,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -2265,7 +2265,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -2555,7 +2555,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-21T23:12:57Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -2600,7 +2600,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -2868,7 +2868,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -3161,7 +3161,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -3442,7 +3442,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -3719,7 +3719,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -4040,7 +4040,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -4311,7 +4311,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -4599,7 +4599,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -4896,7 +4896,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -5184,7 +5184,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -5444,7 +5444,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -5756,7 +5756,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -6031,7 +6031,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -6275,7 +6275,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -6593,7 +6593,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -6939,7 +6939,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -7278,7 +7278,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -7567,7 +7567,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -7812,7 +7812,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -8084,7 +8084,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -8345,7 +8345,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -8684,7 +8684,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-22T21:39:08Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -43341,7 +43341,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-21T23:12:57Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -43593,7 +43593,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-21T23:12:57Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -43860,7 +43860,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-21T23:12:57Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -44452,7 +44452,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-21T23:12:57Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -44763,7 +44763,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-21T23:12:57Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -45063,7 +45063,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-21T23:12:57Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -45359,7 +45359,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-21T23:12:57Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -45936,7 +45936,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-21T23:12:57Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -46230,7 +46230,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-16T13:56:19Z",
-      "last_seen": "2026-12-21T23:12:57Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -54014,7 +54014,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-17T17:54:45Z",
-      "last_seen": "2026-12-21T23:12:57Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -81112,7 +81112,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-24T21:25:00Z",
-      "last_seen": "2026-12-29T00:45:38Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -81141,6 +81141,7 @@
       "authors": [
         "Wanyun Li",
         "Zipeng Xu",
+        "Yiwei Xu",
         "Shiquan Liu",
         "Yifei Yu",
         "Tengfei Wang",
@@ -81149,8 +81150,8 @@
       ],
       "abstract": "Near real-time semantic TDOM (True Digital Orthophoto Map) generation from UAV imagery is crucial for disaster response, demanding active, low-latency processing during image acquisition. We present Semantic-ATDOM, a novel framework that actively generates semantic 2D panoramic maps via integrating online SfM, incremental 3D Gaussian Splatting (3DGS) optimization, and 2D open-vocabulary segmentation. Specifically, we enhance incremental 3D Gaussian optimization with a hierarchical structure, propagating pixel-wise semantic labels from foundation models to 3D Gaussians via reliability-weighted mapping. To address inconsistent cross-view semantic labels, we introduce a multi-view fusion mechanism that incrementally updates semantic states of Gaussians using historical and incoming image contexts. For robust orthographic output, a heuristic strategy eliminates Gaussians with excessive scale and insufficient viewing-direction support. Experiments show that our framework achieves competitive performance compared to state-of-the-art methods on indoor scenes, and consistently outperforms existing approaches in semantic accuracy and per-image latency on large-scale UAV scenes. Project page: https://semantic-atdom.pages.dev/",
       "published": "2026-12-24T12:05:47Z",
-      "updated": "2026-12-24T12:05:47Z",
-      "version": 1,
+      "updated": "2026-12-28T02:55:25Z",
+      "version": 2,
       "identifiers": {
         "arxiv": [
           "2612.40864"
@@ -81160,14 +81161,14 @@
       "url": "https://arxiv.org/abs/2612.40864",
       "pdf": "https://arxiv.org/pdf/2612.40864",
       "venue": "arXiv",
-      "comment": "Project page: https://semantic-atdom.pages.dev/",
+      "comment": "Project page: https://semantic-atdom.pages.dev/ v2: Updated author information and appendix formatting",
       "categories": [
         "cs.CV"
       ],
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-25T21:29:41Z",
-      "last_seen": "2026-12-29T00:45:38Z",
+      "last_seen": "2026-12-29T22:20:24Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -81190,29 +81191,145 @@
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
+      "versions": [
+        {
+          "title": "Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery",
+          "version": 1,
+          "updated": "2026-12-24T12:05:47Z",
+          "published": "2026-12-24T12:05:47Z"
+        }
+      ]
+    },
+    "arxiv:2612.42302": {
+      "id": "arxiv:2612.42302",
+      "title": "AeroGround: Language Grounding in Large-Scale Aerial Gaussian Scenes",
+      "authors": [
+        "Yuxiang Zhong",
+        "Yushan Liu",
+        "Quanzhi Kong",
+        "Qirui Huang",
+        "Jun Wei",
+        "Hui Huang"
+      ],
+      "abstract": "Grounding natural-language queries in large-scale aerial 3D scenes requires distinguishing visually similar structures and estimating their 3D support. Large viewpoint changes and incomplete observations make both tasks challenging. We present AeroGround, a query-time framework that couples active view exploration with evidence-guided structural refinement. Active Query-guided View Exploration (AQVE) maintains competing cross-view target hypotheses and selects informative views to resolve ambiguity. It associates observations across views and accumulates visibility-aware positive and negative evidence to guide subsequent exploration. Evidence-Guided Structural Refinement (ESR) consolidates reliable foreground and background observations into Gaussian-level target posteriors and combines them with local geometric consistency to recover missing support while suppressing foreground leakage. AeroGround operates directly on standard 3D Gaussian Splatting without scene-specific semantic feature optimization or storage. We also introduce AeroRef3D, a benchmark covering spatial-attribute, commonsense, functional, and hypothetical queries with zero-to-many targets across six aerial scenes. Experiments show that AeroGround substantially outperforms the evaluated baselines on AeroRef3D and achieves competitive results on two aerial open-vocabulary segmentation benchmarks.",
+      "published": "2026-12-25T17:38:44Z",
+      "updated": "2026-12-25T17:38:44Z",
+      "version": 1,
+      "identifiers": {
+        "arxiv": [
+          "2612.42302"
+        ],
+        "doi": []
+      },
+      "url": "https://arxiv.org/abs/2612.42302",
+      "pdf": "https://arxiv.org/pdf/2612.42302",
+      "venue": "arXiv",
+      "comment": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "imported": false,
+      "origin": "arxiv",
+      "first_seen": "2026-12-29T22:20:24Z",
+      "last_seen": "2026-12-29T22:20:24Z",
+      "classification": {
+        "bucket": "related",
+        "tracks": [
+          "OV"
+        ],
+        "task": "segmentation-unspecified",
+        "methods": [],
+        "basis": "title+abstract",
+        "certainty": "needs-review",
+        "evidence": [
+          {
+            "label": "OV",
+            "quote": "ines on AeroRef3D and achieves competitive results on two aerial open-vocabulary segmentation benchmarks."
+          }
+        ],
+        "note": "自动关键词初筛；标签可能来自背景或对比描述，不代表已核实任务设置、实验条件或论文贡献。"
+      },
+      "review_status": "candidate",
+      "full_text_read": false,
+      "warnings": [],
+      "versions": []
+    },
+    "arxiv:2612.43200": {
+      "id": "arxiv:2612.43200",
+      "title": "COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding",
+      "authors": [
+        "Wei Deng",
+        "Huifang Li",
+        "Huanfeng Shen",
+        "Yining Liu",
+        "Shujing Jiang"
+      ],
+      "abstract": "Open-vocabulary 3D scene understanding allows users to locate objects in reconstructed scenes through natural-language queries. In unmanned aerial vehicle (UAV) imagery, differences in viewpoint, scale, and occlusion often yield inconsistent segmentations of the same object. Directly fusing these observations can spread query responses to neighboring objects and cause false positives in views where the target is absent. We propose Cross-View Open-Vocabulary Semantic Gaussian Splatting (COS-GS), which links cross-view fusion, language calibration, and semantic decoding through sparse assignments of Gaussians to scene-specific codewords. For each Gaussian, COS-GS selects visible observations by rendering contribution and learns fusion weights from cross-view redundancy and semantic consistency. Each fused feature is a weighted combination of a few codewords, and the assignment weights also pool local appearance cues for each codeword. COS-GS combines these cues with codeword co-occurrence on the same Gaussians to refine the text embedding and calibrate query-codeword similarities. The same assignments map the calibrated responses back to the Gaussians, where the decoder adjusts foreground scores using the 3D response distribution and its projected coverage across fitting views. With geometry and pretrained encoders fixed, we jointly optimize the scene codebook and semantic modules through differentiable rendering. Region-text similarities from a remote-sensing vision-language model provide supervision without manually annotated masks. Under a common evaluation protocol across seven UAV scenes, COS-GS achieves a mean intersection over union (mIoU) of $(39.93 \\pm 0.18)$% for visible targets, exceeding the best baseline by 5.77 percentage points. When targets are absent, false positives cover 5.05% of valid pixels on average.",
+      "published": "2026-12-23T02:08:55Z",
+      "updated": "2026-12-23T02:08:55Z",
+      "version": 1,
+      "identifiers": {
+        "arxiv": [
+          "2612.43200"
+        ],
+        "doi": []
+      },
+      "url": "https://arxiv.org/abs/2612.43200",
+      "pdf": "https://arxiv.org/pdf/2612.43200",
+      "venue": "arXiv",
+      "comment": "37 pages, 10 figures, 16 tables, including appendices",
+      "categories": [
+        "cs.CV"
+      ],
+      "imported": false,
+      "origin": "arxiv",
+      "first_seen": "2026-12-29T22:20:24Z",
+      "last_seen": "2026-12-29T22:20:24Z",
+      "classification": {
+        "bucket": "related",
+        "tracks": [
+          "OV"
+        ],
+        "task": "segmentation-unspecified",
+        "methods": [
+          "vision-language"
+        ],
+        "basis": "title+abstract",
+        "certainty": "needs-review",
+        "evidence": [
+          {
+            "label": "OV",
+            "quote": "COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding\nOpen-vocabulary 3D scene understanding allo"
+          }
+        ],
+        "note": "自动关键词初筛；标签可能来自背景或对比描述，不代表已核实任务设置、实验条件或论文贡献。"
+      },
+      "review_status": "candidate",
+      "full_text_read": false,
+      "warnings": [],
       "versions": []
     }
   },
   "queries": {
     "domain-adaptation": {
       "query_hash": "52a0e3ccb5dcd110a89f76d62f205b770feabd580d61865036a2d120984fe103",
-      "completed_until": "2026-12-29T00:45:38Z",
-      "last_success": "2026-12-29T00:45:38Z"
+      "completed_until": "2026-12-29T22:20:24Z",
+      "last_success": "2026-12-29T22:20:24Z"
     },
     "domain-generalization": {
       "query_hash": "34da850c85904e713808457a261b5e71ec38af5f1ba43ae66b255e7ccec87643",
-      "completed_until": "2026-12-29T00:45:38Z",
-      "last_success": "2026-12-29T00:45:38Z"
+      "completed_until": "2026-12-29T22:20:24Z",
+      "last_success": "2026-12-29T22:20:24Z"
     },
     "open-vocabulary": {
       "query_hash": "c8ec8aae43f6a1ec15d3f4d452aee7ff452d90e96c7ce39fd4c7829b000a56e1",
-      "completed_until": "2026-12-29T00:45:38Z",
-      "last_success": "2026-12-29T00:45:38Z"
+      "completed_until": "2026-12-29T22:20:24Z",
+      "last_success": "2026-12-29T22:20:24Z"
     },
     "test-time-adaptation": {
       "query_hash": "c784e33a5515a6f3fe7d2856ccf48db2b801efbc836af1ba5609208716d981ea",
-      "completed_until": "2026-12-29T00:45:38Z",
-      "last_success": "2026-12-29T00:45:38Z"
+      "completed_until": "2026-12-29T22:20:24Z",
+      "last_success": "2026-12-29T22:20:24Z"
     }
   },
   "events": [
@@ -83362,63 +83479,32 @@
       "paper_id": "arxiv:2612.40864",
       "title": "Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery",
       "at": "2026-12-25T21:29:41Z"
+    },
+    {
+      "key": "7a948caeb0b3e25c0080b3bd",
+      "kind": "discovered",
+      "paper_id": "arxiv:2612.42302",
+      "title": "AeroGround: Language Grounding in Large-Scale Aerial Gaussian Scenes",
+      "at": "2026-12-29T22:20:24Z"
+    },
+    {
+      "key": "0ffde9ecb2b262f77a2bf7ae",
+      "kind": "revised",
+      "paper_id": "arxiv:2612.40864",
+      "title": "Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery",
+      "at": "2026-12-29T22:20:24Z",
+      "previous_version": 1
+    },
+    {
+      "key": "c2e83d6749ce2083ee5c6da9",
+      "kind": "discovered",
+      "paper_id": "arxiv:2612.43200",
+      "title": "COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding",
+      "at": "2026-12-29T22:20:24Z"
     }
   ],
-  "revision_cursor": 185,
+  "revision_cursor": 225,
   "runs": [
-    {
-      "at": "2026-10-16T13:56:19Z",
-      "status": "ok",
-      "counts": {
-        "new": 1,
-        "revised": 0,
-        "existing": 11,
-        "metadata": 0,
-        "unchanged": 31,
-        "conflict": 0
-      },
-      "sources": [
-        {
-          "source": "domain-adaptation",
-          "start": "2026-10-08T19:20:19Z",
-          "end": "2026-10-16T13:56:19Z",
-          "backlog_days": 0,
-          "status": "ok",
-          "matched": 1
-        },
-        {
-          "source": "domain-generalization",
-          "start": "2026-10-08T19:20:19Z",
-          "end": "2026-10-16T13:56:19Z",
-          "backlog_days": 0,
-          "status": "ok",
-          "matched": 0
-        },
-        {
-          "source": "open-vocabulary",
-          "start": "2026-10-08T19:20:19Z",
-          "end": "2026-10-16T13:56:19Z",
-          "backlog_days": 0,
-          "status": "ok",
-          "matched": 2
-        },
-        {
-          "source": "test-time-adaptation",
-          "start": "2026-10-08T19:20:19Z",
-          "end": "2026-10-16T13:56:19Z",
-          "backlog_days": 0,
-          "status": "ok",
-          "matched": 0
-        },
-        {
-          "source": "known-revisions",
-          "status": "ok",
-          "checked": 40,
-          "total_known": 164
-        }
-      ],
-      "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
-    },
     {
       "at": "2026-10-16T14:13:09Z",
       "status": "ok",
@@ -88129,55 +88215,108 @@
         }
       ],
       "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
+    },
+    {
+      "at": "2026-12-29T22:20:24Z",
+      "status": "ok",
+      "counts": {
+        "new": 2,
+        "revised": 1,
+        "existing": 0,
+        "metadata": 0,
+        "unchanged": 42,
+        "conflict": 0
+      },
+      "sources": [
+        {
+          "source": "domain-adaptation",
+          "start": "2026-12-22T00:45:38Z",
+          "end": "2026-12-29T22:20:24Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 1
+        },
+        {
+          "source": "domain-generalization",
+          "start": "2026-12-22T00:45:38Z",
+          "end": "2026-12-29T22:20:24Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 1
+        },
+        {
+          "source": "open-vocabulary",
+          "start": "2026-12-22T00:45:38Z",
+          "end": "2026-12-29T22:20:24Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 3
+        },
+        {
+          "source": "test-time-adaptation",
+          "start": "2026-12-22T00:45:38Z",
+          "end": "2026-12-29T22:20:24Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 0
+        },
+        {
+          "source": "known-revisions",
+          "status": "ok",
+          "checked": 40,
+          "total_known": 294
+        }
+      ],
+      "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
     }
   ],
   "zotero_last_run": {
-    "at": "2026-12-29T00:45:38Z",
+    "at": "2026-12-29T22:20:24Z",
     "status": "disabled",
     "added": 0,
     "matched": 0,
     "conflicts": 0
   },
   "last_run": {
-    "at": "2026-12-29T00:45:38Z",
+    "at": "2026-12-29T22:20:24Z",
     "status": "ok",
     "counts": {
-      "new": 0,
-      "revised": 0,
+      "new": 2,
+      "revised": 1,
       "existing": 0,
       "metadata": 0,
-      "unchanged": 44,
+      "unchanged": 42,
       "conflict": 0
     },
     "sources": [
       {
         "source": "domain-adaptation",
-        "start": "2026-12-20T20:55:13Z",
-        "end": "2026-12-29T00:45:38Z",
+        "start": "2026-12-22T00:45:38Z",
+        "end": "2026-12-29T22:20:24Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 1
       },
       {
         "source": "domain-generalization",
-        "start": "2026-12-20T20:55:13Z",
-        "end": "2026-12-29T00:45:38Z",
+        "start": "2026-12-22T00:45:38Z",
+        "end": "2026-12-29T22:20:24Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 1
       },
       {
         "source": "open-vocabulary",
-        "start": "2026-12-20T20:55:13Z",
-        "end": "2026-12-29T00:45:38Z",
+        "start": "2026-12-22T00:45:38Z",
+        "end": "2026-12-29T22:20:24Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 2
+        "matched": 3
       },
       {
         "source": "test-time-adaptation",
-        "start": "2026-12-20T20:55:13Z",
-        "end": "2026-12-29T00:45:38Z",
+        "start": "2026-12-22T00:45:38Z",
+        "end": "2026-12-29T22:20:24Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 0
@@ -88186,14 +88325,14 @@
         "source": "known-revisions",
         "status": "ok",
         "checked": 40,
-        "total_known": 292
+        "total_known": 294
       }
     ],
     "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
   },
-  "last_full_success": "2026-12-29T00:45:38Z",
+  "last_full_success": "2026-12-29T22:20:24Z",
   "llm_last_run": {
-    "at": "2026-12-29T00:46:00Z",
+    "at": "2026-12-29T22:20:45Z",
     "status": "failed",
     "attempted": 5,
     "succeeded": 0,
@@ -88204,25 +88343,25 @@
         "type": "HTTPError"
       },
       {
+        "id": "arxiv:2612.42302",
+        "type": "HTTPError"
+      },
+      {
+        "id": "arxiv:2612.43200",
+        "type": "HTTPError"
+      },
+      {
         "id": "arxiv:2612.40864",
         "type": "HTTPError"
       },
       {
         "id": "arxiv:2612.38470",
         "type": "HTTPError"
-      },
-      {
-        "id": "arxiv:2612.35226",
-        "type": "HTTPError"
-      },
-      {
-        "id": "arxiv:2612.26390",
-        "type": "HTTPError"
       }
     ],
     "model": "gpt-6.1-sol",
     "budget": 8,
-    "budget_used_today": 0,
+    "budget_used_today": 5,
     "aborted": "model-unavailable"
   },
   "llm_budget": {
@@ -88247,6 +88386,6 @@
     "2026-12-25": 5,
     "2026-12-26": 5,
     "2026-12-27": 5,
-    "2026-12-29": 5
+    "2026-12-29": 10
   }
 }
