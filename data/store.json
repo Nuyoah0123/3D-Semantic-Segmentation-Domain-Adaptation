@@ -10046,7 +10046,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -13375,7 +13375,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -16508,7 +16508,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -16715,7 +16715,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-13T20:47:44Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -54501,7 +54501,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-18T18:15:46Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -54758,7 +54758,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-18T18:15:46Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -55028,7 +55028,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-18T18:15:46Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -55352,7 +55352,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-18T18:15:46Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -55560,7 +55560,7 @@
       "imported": true,
       "origin": "arxiv",
       "first_seen": "2026-10-18T18:15:46Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -74252,7 +74252,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-01T07:12:27Z",
-      "last_seen": "2026-12-23T21:28:30Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -74914,7 +74914,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-03T18:25:33Z",
-      "last_seen": "2026-12-23T21:28:30Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -75155,7 +75155,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-03T18:25:33Z",
-      "last_seen": "2026-12-23T21:28:30Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -75420,7 +75420,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-03T18:25:33Z",
-      "last_seen": "2026-12-23T21:28:30Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -75717,7 +75717,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-03T18:25:33Z",
-      "last_seen": "2026-12-23T21:28:30Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -76022,7 +76022,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-04T23:27:50Z",
-      "last_seen": "2026-12-23T21:28:30Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -76319,7 +76319,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-04T23:27:50Z",
-      "last_seen": "2026-12-23T21:28:30Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -76636,7 +76636,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-04T23:27:50Z",
-      "last_seen": "2026-12-23T21:28:30Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -76915,7 +76915,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-08T05:20:45Z",
-      "last_seen": "2026-12-23T21:28:30Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -77274,7 +77274,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-09T02:02:49Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -77673,7 +77673,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-09T02:02:49Z",
-      "last_seen": "2026-12-23T21:28:30Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -77908,7 +77908,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-09T02:02:49Z",
-      "last_seen": "2026-12-23T21:28:30Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -78205,7 +78205,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -78437,7 +78437,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -78740,7 +78740,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -79031,8 +79031,8 @@
       ],
       "abstract": "Online zero-shot 3D instance segmentation is a challenging task for embodied applications. Existing methods have achieved promising results by leveraging the rich 2D segmentation priors provided by visual foundation models (VFMs). However, these methods generally assume that the scene remains unchanged. In long-term observations, this assumption may no longer hold, as objects can move or disappear, leaving outdated instances and geometry in the reconstructed map. Detecting such changes is challenging due to occlusions, incomplete observations, and continuously updated instance identities. To address these challenges, we propose an online framework that combines open-vocabulary 3D instance segmentation with long-term scene updating. Our framework maintains instance submaps over a shared global map and integrates disjoint merging with multi-observation change verification. It tracks submaps through updates and merges to identify and remove outdated instances and geometry while maintaining consistent 3D segmentation results. Extensive experiments on ScanNet200 and SceneNN demonstrate that our method also improves instance segmentation performance in static scenes. Evaluations on 3RScan and Flat further show its effectiveness in long-term scene updating.",
       "published": "2026-12-09T05:34:28Z",
-      "updated": "2026-12-09T05:34:28Z",
-      "version": 1,
+      "updated": "2026-12-26T08:03:28Z",
+      "version": 2,
       "identifiers": {
         "arxiv": [
           "2612.14370"
@@ -79049,7 +79049,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -79072,7 +79072,14 @@
       "review_status": "candidate",
       "full_text_read": false,
       "warnings": [],
-      "versions": [],
+      "versions": [
+        {
+          "title": "LongTermSeg3D: Online Zero-Shot 3D Instance Segmentation with Long-Term Map Updating",
+          "version": 1,
+          "updated": "2026-12-09T05:34:28Z",
+          "published": "2026-12-09T05:34:28Z"
+        }
+      ],
       "ai_draft": {
         "summary_zh": "本文研究在线零样本、开放词汇三维实例分割中的长期地图更新：物体移动或消失后，旧实例与几何可能残留。作者以共享全局TSDF上的实例子地图、不相交合并及多观测RGB-D变化验证维护地图，并在导出时细化实例标签。作者报告在ScanNet200和SceneNN上改善实例分割，在3RScan和Flat上实现有效的长期场景更新；所给句子未说明具体性能数值。",
         "problem": {
@@ -79290,7 +79297,7 @@
         "prompt_version": "3d-seg-reading-v4",
         "generated_at": "2026-12-10T06:25:53Z",
         "human_approved": false,
-        "stale": false,
+        "stale": true,
         "source_hash": "6b85d62e86cad71670bbb3bdf50e53abfa7fa7b13b7fb7f3c2d1c39aa8cf2aea",
         "scope": "pdf-evidence",
         "input_pages": [
@@ -79338,7 +79345,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -79645,7 +79652,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-10T06:23:50Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -79977,7 +79984,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-11T08:10:52Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [],
@@ -80269,7 +80276,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-11T08:10:52Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -80578,7 +80585,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-14T06:40:35Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -80885,7 +80892,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-16T07:45:55Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "core",
         "tracks": [
@@ -80943,7 +80950,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-16T07:45:55Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -81004,7 +81011,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-17T20:43:19Z",
-      "last_seen": "2026-12-24T21:25:00Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -81056,7 +81063,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-22T21:39:08Z",
-      "last_seen": "2026-12-29T00:45:38Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -81112,7 +81119,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-24T21:25:00Z",
-      "last_seen": "2026-12-30T23:50:49Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -81168,7 +81175,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-25T21:29:41Z",
-      "last_seen": "2026-12-30T23:50:49Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -81231,7 +81238,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-29T22:20:24Z",
-      "last_seen": "2026-12-30T23:50:49Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -81284,7 +81291,7 @@
       "imported": false,
       "origin": "arxiv",
       "first_seen": "2026-12-29T22:20:24Z",
-      "last_seen": "2026-12-30T23:50:49Z",
+      "last_seen": "2026-12-31T22:05:06Z",
       "classification": {
         "bucket": "related",
         "tracks": [
@@ -81308,28 +81315,137 @@
       "full_text_read": false,
       "warnings": [],
       "versions": []
+    },
+    "arxiv:2612.47764": {
+      "id": "arxiv:2612.47764",
+      "title": "Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback",
+      "authors": [
+        "Raahim Arbaz",
+        "Walid Khalid",
+        "Muhammad Ibrahim Khalid",
+        "Daneyal Rafique",
+        "Irtaza Khalid"
+      ],
+      "abstract": "Deployment of physical AI in settings like autonomous driving, warehouse automation and surgical robotics, face safety-critical scenarios that manifest in the long-tail and are rarely encountered, yet incredibly costly when they occur. Synthesizing such rare, out-of-distribution data is one way to mitigate failure modes that arise when models meet them. Towards that end, we present a novel rare-event synthesis technique that preserves fine-grained features via a novel 2D-to-3D video generation pipeline, reconstructing scene geometry and key features in a domain-agnostic manner. Further, building on recent advances in fine-grained segmentation and Vision-as-Inverse-Graphics (VIG) via coding agents with verifiable feedback as code and physics engine simulations, we construct realistic, controllable rare events that match or outperform state-of-the-art baselines including zero-shot/fine-tuned text-to video diffusion and vanilla VIG approaches at qualitative macro (e.g. FVD) and micro-level (e.g. DINOv3 patch-MMD) visual metrics whilst retaining realism in terms of physics constraint violations and outperforming downstream classifiers trained on these synthetic data.",
+      "published": "2026-12-30T05:05:05Z",
+      "updated": "2026-12-30T05:05:05Z",
+      "version": 1,
+      "identifiers": {
+        "arxiv": [
+          "2612.47764"
+        ],
+        "doi": []
+      },
+      "url": "https://arxiv.org/abs/2612.47764",
+      "pdf": "https://arxiv.org/pdf/2612.47764",
+      "venue": "arXiv",
+      "comment": "preprint under review",
+      "categories": [
+        "cs.CV"
+      ],
+      "imported": false,
+      "origin": "arxiv",
+      "first_seen": "2026-12-31T22:05:06Z",
+      "last_seen": "2026-12-31T22:05:06Z",
+      "classification": {
+        "bucket": "related",
+        "tracks": [],
+        "task": "segmentation-unspecified",
+        "methods": [],
+        "basis": "title+abstract",
+        "certainty": "needs-review",
+        "evidence": [],
+        "note": "自动关键词初筛；标签可能来自背景或对比描述，不代表已核实任务设置、实验条件或论文贡献。"
+      },
+      "review_status": "candidate",
+      "full_text_read": false,
+      "warnings": [],
+      "versions": []
+    },
+    "arxiv:2612.47971": {
+      "id": "arxiv:2612.47971",
+      "title": "Game as Environment: Advancing Spatial Reasoning in VLMs with a 3D Open-World Game",
+      "authors": [
+        "Zecong Tang",
+        "Qing Zong",
+        "Junhao Shen",
+        "Haoran Li",
+        "Li Luo",
+        "Xingjian Ran",
+        "Guozheng Li",
+        "Yue Guo",
+        "Zhanqiu Zhang",
+        "Yiwen Guo",
+        "Bo Dai"
+      ],
+      "abstract": "Spatial reasoning is essential for vision-language models (VLMs) in 3D scene understanding and embodied interaction, yet scalable data with exact 3D ground truth and diverse geometry remains scarce. Unlike costly real-world captures and bounded or slow 3D simulators, 3D open-world games offer deterministic geometry and expandable indoor-outdoor worlds via fast, low-cost rendering. We introduce Game as Environment to test whether a low-photorealism game can advance real-world spatial reasoning and complement real and simulated data. Our lightweight, CPU-only Minecraft data engine integrates procedural 3D world construction, exact geometry and visibility extraction, spatial VQA synthesis, and verification and quality control. On six benchmarks, 500K game examples lift 7B/8B VLMs by 12.8-15.5 percentage points without regression, beating untuned models up to 72B and matched-backbone specialists on average. Accuracy scales log-linearly from 10K to 500K examples, with larger backbones yielding steeper slopes and stronger transfer even at similar in-domain fit. Ablations show transfer relies primarily on coarse 3D scene layout, occlusion structure, and multi-view geometry rather than texture, requiring two-stage anti-shortcut control and a frozen visual front end to avoid domain drift. In joint training, game data acts as a geometric multiplier alongside retained real images, raising MindCube to 85.0%, and adds scene diversity to overcome indoor-simulator overfitting, reaching 83.7% on SAT-Real. These results establish Game as Environment as a verifiable, scalable, and complementary paradigm for VLM spatial reasoning.",
+      "published": "2026-12-30T08:05:50Z",
+      "updated": "2026-12-30T08:05:50Z",
+      "version": 1,
+      "identifiers": {
+        "arxiv": [
+          "2612.47971"
+        ],
+        "doi": []
+      },
+      "url": "https://arxiv.org/abs/2612.47971",
+      "pdf": "https://arxiv.org/pdf/2612.47971",
+      "venue": "arXiv",
+      "comment": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "imported": false,
+      "origin": "arxiv",
+      "first_seen": "2026-12-31T22:05:06Z",
+      "last_seen": "2026-12-31T22:05:06Z",
+      "classification": {
+        "bucket": "excluded",
+        "tracks": [],
+        "task": "other",
+        "methods": [
+          "vision-language"
+        ],
+        "basis": "title+abstract",
+        "certainty": "needs-review",
+        "evidence": [
+          {
+            "label": "OV",
+            "quote": "me as Environment: Advancing Spatial Reasoning in VLMs with a 3D Open-World Game\nSpatial reasoning is essential for vision-language models (VLMs) in 3D scene understanding and"
+          },
+          {
+            "label": "OV-related",
+            "quote": "仅有 open-set/open-world 线索，开放词汇设置待确认"
+          }
+        ],
+        "note": "自动关键词初筛；标签可能来自背景或对比描述，不代表已核实任务设置、实验条件或论文贡献。"
+      },
+      "review_status": "candidate",
+      "full_text_read": false,
+      "warnings": [],
+      "versions": []
     }
   },
   "queries": {
     "domain-adaptation": {
       "query_hash": "52a0e3ccb5dcd110a89f76d62f205b770feabd580d61865036a2d120984fe103",
-      "completed_until": "2026-12-30T23:50:49Z",
-      "last_success": "2026-12-30T23:50:49Z"
+      "completed_until": "2026-12-31T22:05:06Z",
+      "last_success": "2026-12-31T22:05:06Z"
     },
     "domain-generalization": {
       "query_hash": "34da850c85904e713808457a261b5e71ec38af5f1ba43ae66b255e7ccec87643",
-      "completed_until": "2026-12-30T23:50:49Z",
-      "last_success": "2026-12-30T23:50:49Z"
+      "completed_until": "2026-12-31T22:05:06Z",
+      "last_success": "2026-12-31T22:05:06Z"
     },
     "open-vocabulary": {
       "query_hash": "c8ec8aae43f6a1ec15d3f4d452aee7ff452d90e96c7ce39fd4c7829b000a56e1",
-      "completed_until": "2026-12-30T23:50:49Z",
-      "last_success": "2026-12-30T23:50:49Z"
+      "completed_until": "2026-12-31T22:05:06Z",
+      "last_success": "2026-12-31T22:05:06Z"
     },
     "test-time-adaptation": {
       "query_hash": "c784e33a5515a6f3fe7d2856ccf48db2b801efbc836af1ba5609208716d981ea",
-      "completed_until": "2026-12-30T23:50:49Z",
-      "last_success": "2026-12-30T23:50:49Z"
+      "completed_until": "2026-12-31T22:05:06Z",
+      "last_success": "2026-12-31T22:05:06Z"
     }
   },
   "events": [
@@ -83501,63 +83617,32 @@
       "paper_id": "arxiv:2612.43200",
       "title": "COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding",
       "at": "2026-12-29T22:20:24Z"
+    },
+    {
+      "key": "808bd0d63a8b509ca97b405e",
+      "kind": "discovered",
+      "paper_id": "arxiv:2612.47764",
+      "title": "Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback",
+      "at": "2026-12-31T22:05:06Z"
+    },
+    {
+      "key": "57bd7123dd66a5ba4cd5dbef",
+      "kind": "discovered",
+      "paper_id": "arxiv:2612.47971",
+      "title": "Game as Environment: Advancing Spatial Reasoning in VLMs with a 3D Open-World Game",
+      "at": "2026-12-31T22:05:06Z"
+    },
+    {
+      "key": "5b9c8238b942d422197bf62e",
+      "kind": "revised",
+      "paper_id": "arxiv:2612.14370",
+      "title": "LongTermSeg3D: Online Zero-Shot 3D Instance Segmentation with Long-Term Map Updating",
+      "at": "2026-12-31T22:05:06Z",
+      "previous_version": 1
     }
   ],
-  "revision_cursor": 265,
+  "revision_cursor": 9,
   "runs": [
-    {
-      "at": "2026-10-16T14:16:54Z",
-      "status": "ok",
-      "counts": {
-        "new": 0,
-        "revised": 0,
-        "existing": 0,
-        "metadata": 0,
-        "unchanged": 42,
-        "conflict": 0
-      },
-      "sources": [
-        {
-          "source": "domain-adaptation",
-          "start": "2026-10-09T14:13:09Z",
-          "end": "2026-10-16T14:16:54Z",
-          "backlog_days": 0,
-          "status": "ok",
-          "matched": 0
-        },
-        {
-          "source": "domain-generalization",
-          "start": "2026-10-09T14:13:09Z",
-          "end": "2026-10-16T14:16:54Z",
-          "backlog_days": 0,
-          "status": "ok",
-          "matched": 0
-        },
-        {
-          "source": "open-vocabulary",
-          "start": "2026-10-09T14:13:09Z",
-          "end": "2026-10-16T14:16:54Z",
-          "backlog_days": 0,
-          "status": "ok",
-          "matched": 2
-        },
-        {
-          "source": "test-time-adaptation",
-          "start": "2026-10-09T14:13:09Z",
-          "end": "2026-10-16T14:16:54Z",
-          "backlog_days": 0,
-          "status": "ok",
-          "matched": 0
-        },
-        {
-          "source": "known-revisions",
-          "status": "ok",
-          "checked": 40,
-          "total_known": 164
-        }
-      ],
-      "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
-    },
     {
       "at": "2026-10-16T15:31:25Z",
       "status": "ok",
@@ -88268,55 +88353,108 @@
         }
       ],
       "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
+    },
+    {
+      "at": "2026-12-31T22:05:06Z",
+      "status": "ok",
+      "counts": {
+        "new": 2,
+        "revised": 1,
+        "existing": 0,
+        "metadata": 0,
+        "unchanged": 41,
+        "conflict": 0
+      },
+      "sources": [
+        {
+          "source": "domain-adaptation",
+          "start": "2026-12-23T23:50:49Z",
+          "end": "2026-12-31T22:05:06Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 0
+        },
+        {
+          "source": "domain-generalization",
+          "start": "2026-12-23T23:50:49Z",
+          "end": "2026-12-31T22:05:06Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 1
+        },
+        {
+          "source": "open-vocabulary",
+          "start": "2026-12-23T23:50:49Z",
+          "end": "2026-12-31T22:05:06Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 3
+        },
+        {
+          "source": "test-time-adaptation",
+          "start": "2026-12-23T23:50:49Z",
+          "end": "2026-12-31T22:05:06Z",
+          "backlog_days": 0,
+          "status": "ok",
+          "matched": 0
+        },
+        {
+          "source": "known-revisions",
+          "status": "ok",
+          "checked": 40,
+          "total_known": 296
+        }
+      ],
+      "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
     }
   ],
   "zotero_last_run": {
-    "at": "2026-12-30T23:50:49Z",
+    "at": "2026-12-31T22:05:06Z",
     "status": "disabled",
     "added": 0,
     "matched": 0,
     "conflicts": 0
   },
   "last_run": {
-    "at": "2026-12-30T23:50:49Z",
+    "at": "2026-12-31T22:05:06Z",
     "status": "ok",
     "counts": {
-      "new": 0,
-      "revised": 0,
+      "new": 2,
+      "revised": 1,
       "existing": 0,
       "metadata": 0,
-      "unchanged": 45,
+      "unchanged": 41,
       "conflict": 0
     },
     "sources": [
       {
         "source": "domain-adaptation",
-        "start": "2026-12-22T22:20:24Z",
-        "end": "2026-12-30T23:50:49Z",
+        "start": "2026-12-23T23:50:49Z",
+        "end": "2026-12-31T22:05:06Z",
         "backlog_days": 0,
         "status": "ok",
-        "matched": 1
+        "matched": 0
       },
       {
         "source": "domain-generalization",
-        "start": "2026-12-22T22:20:24Z",
-        "end": "2026-12-30T23:50:49Z",
+        "start": "2026-12-23T23:50:49Z",
+        "end": "2026-12-31T22:05:06Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 1
       },
       {
         "source": "open-vocabulary",
-        "start": "2026-12-22T22:20:24Z",
-        "end": "2026-12-30T23:50:49Z",
+        "start": "2026-12-23T23:50:49Z",
+        "end": "2026-12-31T22:05:06Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 3
       },
       {
         "source": "test-time-adaptation",
-        "start": "2026-12-22T22:20:24Z",
-        "end": "2026-12-30T23:50:49Z",
+        "start": "2026-12-23T23:50:49Z",
+        "end": "2026-12-31T22:05:06Z",
         "backlog_days": 0,
         "status": "ok",
         "matched": 0
@@ -88325,14 +88463,14 @@
         "source": "known-revisions",
         "status": "ok",
         "checked": 40,
-        "total_known": 294
+        "total_known": 296
       }
     ],
     "note": "新增指本站首次发现；修订另计；关键词初筛不等于全文审核。"
   },
-  "last_full_success": "2026-12-30T23:50:49Z",
+  "last_full_success": "2026-12-31T22:05:06Z",
   "llm_last_run": {
-    "at": "2026-12-30T23:51:11Z",
+    "at": "2026-12-31T22:05:28Z",
     "status": "failed",
     "attempted": 5,
     "succeeded": 0,
@@ -88340,6 +88478,10 @@
     "errors": [
       {
         "id": "arxiv:2612.24711",
+        "type": "HTTPError"
+      },
+      {
+        "id": "arxiv:2612.47764",
         "type": "HTTPError"
       },
       {
@@ -88352,10 +88494,6 @@
       },
       {
         "id": "arxiv:2612.40864",
-        "type": "HTTPError"
-      },
-      {
-        "id": "arxiv:2612.38470",
         "type": "HTTPError"
       }
     ],
@@ -88387,6 +88525,7 @@
     "2026-12-26": 5,
     "2026-12-27": 5,
     "2026-12-29": 10,
-    "2026-12-30": 5
+    "2026-12-30": 5,
+    "2026-12-31": 5
   }
 }
